@@ -1,0 +1,55 @@
+{
+  "omy_sign": {
+    "joint_1": 1.0,
+    "joint_2": -1.0,
+    "joint_3": 1.0,
+    "joint_4": -1.0,
+    "joint_5": 1.0,
+    "joint_6": -1.0
+  },
+  "omy_zero_rad": {
+    "joint_1": -0.02454369260617026,
+    "joint_2": 0.9194680842586533,
+    "joint_3": -0.11873011298234859,
+    "joint_4": -0.6059224112148283,
+    "joint_5": 1.5999419617647237,
+    "joint_6": 0.7715923363064775
+  },
+  "gripper_closed_rad": 0.6152765099338249,
+  "gripper_open_rad": 0.0007671776931843203,
+  "range_min_rad": {
+    "joint_1": -5.278427891114491,
+    "joint_2": -1.765611886856373,
+    "joint_3": -3.035747979225684,
+    "joint_4": -4.164757839109516,
+    "joint_5": -2.386874105950058,
+    "joint_6": -2.1567769877672114,
+    "gripper": -3.0173402097710564
+  },
+  "range_max_rad": {
+    "joint_1": 3.6386024288647407,
+    "joint_2": 1.8146992720687134,
+    "joint_3": 2.8961557275280905,
+    "joint_4": 1.552388557340269,
+    "joint_5": 4.968563771961592,
+    "joint_6": 1.0737865515199487,
+    "gripper": -0.24390294527381706
+  },
+  "ready_reading_rad": {
+    "joint_1": -0.02454369260617026,
+    "joint_2": 1.547786614976612,
+    "joint_3": 2.394544009889486,
+    "joint_4": -0.6059224112148283,
+    "joint_5": 1.5999419617647237,
+    "joint_6": -0.01380582709097077,
+    "gripper": -0.0030687107727372827
+  },
+  "created": "2026-09-23 15:16:25",
+  "note": "New operator-selected READY captured read-only from 100 stable samples. Maps to DROID home [0, -36, 0, -144, 0, 108, 0] degrees with gripper open. After operator testing, joint_6 input sign was inverted to correct clockwise/counterclockwise wrist response; its software zero was recomputed to keep READY at Franka J7=0. Other joint directions/scales and calibrated gripper endpoints remain unchanged. Direct-wrist J6 reference is 108 degrees; J7 uses the upstream 45-degree offset compensated in the joint_6 software zero. No motor homing/EEPROM settings changed. Prior calibration backed up under output/omy_ready_captures/omy_calib_robolab.before_droid_20260924_132932.json.",
+  "j6_reset_deg": 108.0,
+  "wrist_mode": "direct",
+  "ready_franka_joint_pos_rad": [0.0, -0.6283185307179586, 0.0, -2.5132741228718345, 0.0, 1.8849555921538759, 0.0],
+  "ready_target": "DroidCfg.default",
+  "ready_capture": "output/omy_ready_captures/ready_20260924_132932.json",
+  "updated": "2026-09-24 13:29:32 Asia/Taipei"
+}
