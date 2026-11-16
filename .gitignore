@@ -53,3 +53,9 @@ pyrightconfig.json
 .claude/scheduled_tasks.lock
 .claude/agents
 .claude/commands
+
+# Runtime artifacts written to the repo root (Kit/Docker/tooling)
+/${data}/
+/.cache/
+/.openpi/
+/.tools/
