@@ -20,6 +20,9 @@ Run from the host desktop with SteamVR/ALVR running and the leader connected.
   --resume DIR      Resume pending layouts using the stored quota and profile.
   --num-episodes N   Total successful episodes (TASK default: 10; object default: all layouts).
   --output-dir DIR  Explicit output directory for a new run.
+  --task-dirs DIR   Task folder (default: single_pnp benchmark), e.g. jugs_pnp_train; in object mode
+                    it selects the layout folder instead of single_pnp.
+  --layouts N...    Object mode: collect only these layout numbers, e.g. --layouts 103 104 110.
   --reset-key KEY   READY/retry key (default: F9).
   --next-layout-key KEY
                     Skip to next layout in object mode (default: F12).
@@ -116,6 +119,8 @@ physics_workers=""
 cpu_workers=""
 cuda_connections=""
 stats_interval=1
+task_dirs=(single_pnp benchmark)
+layouts=()
 while (( $# )); do
   argument="$1"
   case "$argument" in
@@ -130,6 +135,20 @@ while (( $# )); do
         exit 2
       fi
       object_id="$2"
+      shift
+      ;;
+    --layouts)
+      shift
+      while [[ $# -gt 0 && "$1" =~ ^[0-9]+$ ]]; do layouts+=("$1"); shift; done
+      if (( ${#layouts[@]} == 0 )); then
+        printf '%s\n' '--layouts requires layout numbers.' >&2
+        exit 2
+      fi
+      continue
+      ;;
+    --task-dirs)
+      require_value "$argument" "${2:-}"
+      task_dirs=("$2")
       shift
       ;;
     --resume|--output-dir|--reset-key|--next-layout-key|--stats-interval)
@@ -278,6 +297,7 @@ else
   [[ -z "$object_name" ]] || selection_args+=(--object "$object_name")
   [[ -z "$object_id" ]] || selection_args+=(--object-id "$object_id")
   selection_args+=(--episodes-per-layout "$episodes_per_layout")
+  (( ${#layouts[@]} == 0 )) || selection_args+=(--layouts "${layouts[@]}")
 fi
 
 if [[ -n "$output_dir" ]]; then
@@ -328,7 +348,7 @@ fi
 
 collector_command=(
   "$robolab_root/.venv/bin/python" -u "$robolab_root/examples/collect_omy_xr.py"
-  --task-dirs single_pnp benchmark
+  --task-dirs "${task_dirs[@]}"
   "${selection_args[@]}"
   "${profile_args[@]}"
   "${preparation_args[@]}"

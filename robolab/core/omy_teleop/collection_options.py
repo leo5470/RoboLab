@@ -31,6 +31,8 @@ def add_arguments(parser):
     parser.set_defaults(task=None, num_episodes=None)
     parser.add_argument("--object", dest="object_name", help="Collect all retained layouts for this simple-PnP object.")
     parser.add_argument("--object-id", type=int, help="Catalog index; disambiguates duplicate object names.")
+    parser.add_argument("--layouts", type=int, nargs="+",
+                        help="Object mode: collect only these layout numbers (in layout order).")
     parser.add_argument("--episodes-per-layout", type=int, help="Successful episodes per layout (object mode default: 1).")
     parser.add_argument("--resume", type=Path, help="Resume saved total/per-layout quotas from an existing session directory.")
     parser.add_argument("--reset-key", default="F9", help="Unmodified reset/READY key (default: F9).")
@@ -87,6 +89,8 @@ def configure_selection(parser, args):
     args._legacy_gpu_partition_contract = False
     args._omy_contract_options = CONTRACT_OPTIONS
     group = args.object_name is not None or args.object_id is not None
+    if args.layouts is not None and not group:
+        parser.error("--layouts requires object mode (--object/--object-id)")
     if args.resume is not None:
         from .layout_session import LayoutSession
 
@@ -149,15 +153,18 @@ def configure_selection(parser, args):
         args.num_episodes = quota
         args.target_total_successes = metadata.get("target_total_successes")
         args.task = (current or plan.layouts[0]).task
-        args.task_dirs = ["single_pnp"]
+        args.task_dirs = [plan.task_folder]
     elif group:
         if args.task is not None:
             parser.error("Object collection cannot be combined with --task")
-        args.layout_plan = select_layouts(args.object_name, args.object_id)
+        # A single explicit --task-dirs folder selects an alternative layout task folder.
+        folder = args.task_dirs[0] if len(args.task_dirs) == 1 else "single_pnp"
+        args.layout_plan = select_layouts(args.object_name, args.object_id, task_folder=folder,
+                                          layout_indices=args.layouts)
         args.target_total_successes = args.num_episodes
         args.num_episodes = 1 if args.episodes_per_layout is None else args.episodes_per_layout
         args.task = args.layout_plan.layouts[0].task
-        args.task_dirs = ["single_pnp"]
+        args.task_dirs = [args.layout_plan.task_folder]
     else:
         if args.episodes_per_layout is not None:
             parser.error("--episodes-per-layout requires --object or --object-id")

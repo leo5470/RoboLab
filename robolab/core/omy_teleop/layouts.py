@@ -56,14 +56,19 @@ class LayoutPlan:
     object_name: str
     catalog_index: int
     layouts: tuple[Layout, ...]
+    task_folder: str = "single_pnp"
 
     def metadata(self) -> dict:
-        return {
+        result = {
             "schema_version": 1,
             "object_name": self.object_name,
             "catalog_index": self.catalog_index,
             "layouts": [layout.metadata() for layout in self.layouts],
         }
+        # Only non-default folders are recorded, so existing sessions keep their plan identity.
+        if self.task_folder != "single_pnp":
+            result["task_folder"] = self.task_folder
+        return result
 
 
 def _read_manifest(path: Path, key: str) -> list[dict]:
@@ -180,10 +185,14 @@ def _scene_poses(path: Path, names: tuple[str, str]) -> tuple[dict[str, tuple[fl
     return poses, source
 
 
-def select_layouts(object_name=None, object_id=None, *, task_root=None, scene_root=None) -> LayoutPlan:
+def select_layouts(object_name=None, object_id=None, *, task_root=None, scene_root=None,
+                   task_folder="single_pnp", layout_indices=None) -> LayoutPlan:
     """Load retained layouts for one catalog entry, rejecting incompatible rows.
 
     ``task_root`` is the robolab/tasks directory; ``scene_root`` is assets/scenes.
+    ``task_folder`` is a task folder with a single_pnp-style manifest whose scenes live in
+    assets/scenes/simple_pnp; rows missing from the simple_pnp scene manifest are checked
+    against the task row itself. ``layout_indices`` keeps only those layout numbers, in the given order.
     Neither task modules nor USD/Isaac packages are imported by this function.
     """
     if object_name is None and object_id is None:
@@ -197,7 +206,15 @@ def select_layouts(object_name=None, object_id=None, *, task_root=None, scene_ro
         catalog_id = int(object_id)
     tasks_root = Path(task_root or _ROOT / "tasks").resolve()
     scenes_root = Path(scene_root or _ROOT.parent / "assets/scenes").resolve()
-    task_rows = _read_manifest(tasks_root / "single_pnp/manifest.json", "tasks")
+    if not isinstance(task_folder, str) or not re.fullmatch(r"[A-Za-z0-9_]+", task_folder):
+        raise ValueError(f"Invalid task folder {task_folder!r}")
+    wanted = None
+    if layout_indices is not None:
+        order = [int(value) for value in layout_indices]
+        wanted = {value: position for position, value in enumerate(order)}
+        if not wanted or len(wanted) != len(order):
+            raise ValueError("Layout selection is empty or repeats a layout")
+    task_rows = _read_manifest(tasks_root / task_folder / "manifest.json", "tasks")
     scene_rows = _read_manifest(scenes_root / "simple_pnp/manifest.json", "scenes")
     scenes = {}
     for row in scene_rows:
@@ -205,6 +222,12 @@ def select_layouts(object_name=None, object_id=None, *, task_root=None, scene_ro
         if not isinstance(key, str) or key in scenes:
             raise ValueError("Scene manifest contains invalid or duplicate scene names")
         scenes[key] = row
+    if task_folder != "single_pnp":
+        for row in task_rows:
+            key = Path(str(row.get("scene", ""))).name
+            if key and key not in scenes:
+                scenes[key] = {"catalog_index": row.get("catalog_index"), "target": {"name": row.get("target")},
+                               "destination": {"name": row.get("destination")}}
     selected = []
     for row in task_rows:
         filename = row.get("task")
@@ -216,13 +239,15 @@ def select_layouts(object_name=None, object_id=None, *, task_root=None, scene_ro
             continue
         if catalog_id is not None and int(index) != catalog_id:
             continue
+        if wanted is not None and int(layout_index) not in wanted:
+            continue
         selected.append((int(index), int(layout_index), row))
     if not selected:
         raise ValueError(f"No retained layouts for object {object_name!r}, catalog ID {object_id!r}")
     indices = {index for index, _, _ in selected}
     if len(indices) != 1:
         raise ValueError(f"Object name selects multiple catalog entries {sorted(indices)}; use --object-id")
-    selected.sort(key=lambda item: item[1])
+    selected.sort(key=lambda item: item[1] if wanted is None else wanted[item[1]])
     seen_indices = set()
     seen_tasks = set()
     layouts = []
@@ -247,9 +272,9 @@ def select_layouts(object_name=None, object_id=None, *, task_root=None, scene_ro
                 or scene_row.get("target", {}).get("name") != target
                 or scene_row.get("destination", {}).get("name") != destination):
             raise ValueError(f"Task and scene manifests disagree: {task}")
-        _scoped_file(tasks_root / "single_pnp", row["task"], suffix=".py")
+        _scoped_file(tasks_root / task_folder, row["task"], suffix=".py")
         scene_file = _scoped_file(scenes_root, relative, suffix=".usda")
-        resolution = resolve_selected_task(task, ["single_pnp"], task_root=tasks_root)
+        resolution = resolve_selected_task(task, [task_folder], task_root=tasks_root)
         poses, signature = _scene_poses(scene_file, (target, destination))
         layout = Layout(task, resolution, scene_file, relative, poses,
                         hashlib.sha256(scene_file.read_bytes()).hexdigest(), layout_index, target, destination)
@@ -260,4 +285,7 @@ def select_layouts(object_name=None, object_id=None, *, task_root=None, scene_ro
             raise ValueError(f"Scenes differ beyond target/bin translation and orientation: {scene_file}")
         task_signature, scene_signature = definition, signature
         layouts.append(layout)
-    return LayoutPlan(selected_name, next(iter(indices)), tuple(layouts))
+    if wanted is not None and len(layouts) != len(wanted):
+        missing = sorted(set(wanted) - {layout.layout_index for layout in layouts})
+        raise ValueError(f"Requested layouts not found for {selected_name!r}: {missing}")
+    return LayoutPlan(selected_name, next(iter(indices)), tuple(layouts), task_folder)

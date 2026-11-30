@@ -47,10 +47,10 @@ messages report mapped joint offsets, a closed trigger, stale input, or the
 required stability interval. A real pose offset still needs alignment or
 recalibration; the reader only corrects whole revolutions.
 
-Example:
+Example (run every command in this guide from the repository root, which holds `.venv`):
 
 ```bash
-cd /tmp2/leocheng/RoboLab && .venv/bin/python -u examples/collect_omy_xr.py --task BananaInBowlTask --source serial --port /dev/robotis_left --calib /tmp2/leocheng/RoboLab/omy_calib_robolab.json --device cuda:0 --render-gpu 0 --cpu-workers 8 --physics-workers 0 --cuda-connections 1 --task-checks cpu --xr-resolution-multiplier 0.8 --vel-scale 2 --stats-interval 1
+.venv/bin/python -u examples/collect_omy_xr.py --task BananaInBowlTask --source serial --port /dev/robotis_left --calib omy_calib_robolab.json --device cuda:0 --render-gpu 0 --cpu-workers 8 --physics-workers 0 --cuda-connections 1 --task-checks cpu --xr-resolution-multiplier 0.8 --vel-scale 2 --stats-interval 1
 ```
 
 For the optimized CUDA profile described below, use the Bash launcher with a
@@ -528,10 +528,9 @@ and `omy_performance.json`; actual headset smoothness also depends on SteamVR.
 The default native-15 collection profile can also be specified explicitly:
 
 ```bash
-cd /tmp2/leocheng/RoboLab
-PYTHONPATH=/tmp2/leocheng/RoboLab .venv/bin/python -u examples/collect_omy_xr.py \
+PYTHONPATH=. .venv/bin/python -u examples/collect_omy_xr.py \
   --task BananaInBowlTask --source serial --port /dev/robotis_left \
-  --calib /tmp2/leocheng/RoboLab/omy_calib_robolab.json \
+  --calib omy_calib_robolab.json \
   --device cuda:0 --render-gpu 0 --cpu-workers 8 --physics-workers 0 \
   --cuda-connections 1 --task-checks cpu \
   --control-hz 15 --solver-position-iterations 32 --gpu-max-num-partitions 2 \
@@ -689,7 +688,7 @@ link to each batch log, configuration/dependency report, raw test HDF5 and
 postprocessor QC. Reproduce the suite without opening a leader or headset:
 
 ```bash
-cd /tmp2/leocheng/RoboLab && .venv/bin/python -u scripts/check_omy_benchmark.py --gpu 1 --batch-size 6 --steps 30 --seeds 2
+.venv/bin/python -u scripts/check_omy_benchmark.py --gpu 1 --batch-size 6 --steps 30 --seeds 2
 ```
 
 ### Live XR verification
@@ -700,7 +699,7 @@ grasp–lift–release sequence. Each run gets a new output directory. Compare
 the saved windows with:
 
 ```bash
-cd /tmp2/leocheng/RoboLab && .venv/bin/python -u examples/teleop_omy_xr.py --task BananaInBowlTask --source serial --port /dev/robotis_left --calib /tmp2/leocheng/RoboLab/omy_calib_robolab.json --device cuda:0 --render-gpu 0 --cpu-workers 8 --physics-workers 2 --xr-resolution-multiplier 0.8 --vel-scale 2 --steps 600 --stats-interval 5 --contact-sensors full
+.venv/bin/python -u examples/teleop_omy_xr.py --task BananaInBowlTask --source serial --port /dev/robotis_left --calib omy_calib_robolab.json --device cuda:0 --render-gpu 0 --cpu-workers 8 --physics-workers 2 --xr-resolution-multiplier 0.8 --vel-scale 2 --steps 600 --stats-interval 5 --contact-sensors full
 ```
 
 Repeat the same command with `--contact-sensors required`. Keep the L100
@@ -727,7 +726,7 @@ Render policy-camera observations later, after collection, using the recorded
 states and the OMY absolute-joint task registration:
 
 ```bash
-cd /tmp2/leocheng/RoboLab && .venv/bin/python scripts/materialize_demo_images.py --input output/omy_teleop/<run>/omy_demos.hdf5 --output output/omy_teleop/<run>/omy_demos_images.hdf5 --device cuda:0
+.venv/bin/python scripts/materialize_demo_images.py --input output/omy_teleop/<run>/omy_demos.hdf5 --output output/omy_teleop/<run>/omy_demos_images.hdf5 --device cuda:0
 ```
 
 Use an output directory separate from the raw recording if the image-enriched

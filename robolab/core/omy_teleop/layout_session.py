@@ -110,7 +110,12 @@ class LayoutSession:
                 or stored_plan["schema_version"] != 1):
             raise ValueError("Invalid recorded layout plan")
         if plan is None:
-            plan = select_layouts(stored_plan.get("object_name"), stored_plan.get("catalog_index"))
+            folder = stored_plan.get("task_folder", "single_pnp")
+            indices = None
+            if folder != "single_pnp":
+                indices = [layout.get("layout_index") for layout in stored_plan.get("layouts", [])]
+            plan = select_layouts(stored_plan.get("object_name"), stored_plan.get("catalog_index"),
+                                  task_folder=folder, layout_indices=indices)
         try:
             same_plan = _portable_plan(stored_plan) == _portable_plan(plan.metadata())
         except (KeyError, TypeError, AttributeError) as exc:
