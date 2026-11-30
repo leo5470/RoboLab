@@ -16,6 +16,46 @@ import time
 # can still be replayed, rendered and used as MimicGen sources.
 _SPEED_SOURCE_LINE = re.compile(rb'^[ \t]*"speed_source": "[a-z]+",\r?\n', re.M)
 
+# Instruction (prompt) text never reaches the simulation, so a recording whose task file
+# was later changed only in its class-level ``instruction = ...`` assignment still replays
+# identically. Such changes are listed per task directory in this file.
+TASK_SOURCE_HISTORY = "task_source_history.json"
+
+
+def instruction_neutral_sha256(contents: bytes, path: Path | str = "<task>") -> str:
+    """sha256 of a task file with every class-level ``instruction = ...`` value blanked."""
+    text = contents.decode("utf-8")
+    tree = ast.parse(text, filename=str(path))
+    lines = text.splitlines(keepends=True)
+    spans = []
+    for node in tree.body:
+        if not isinstance(node, ast.ClassDef):
+            continue
+        for item in node.body:
+            if isinstance(item, ast.Assign):
+                targets = item.targets
+            elif isinstance(item, ast.AnnAssign) and item.value is not None:
+                targets = [item.target]
+            else:
+                continue
+            if any(isinstance(t, ast.Name) and t.id == "instruction" for t in targets):
+                v = item.value
+                spans.append((v.lineno, v.col_offset, v.end_lineno, v.end_col_offset))
+    if not spans:
+        raise ValueError(f"No class-level instruction assignment in {path}")
+    offsets = [0]
+    for line in lines:
+        offsets.append(offsets[-1] + len(line.encode("utf-8")))
+    raw = text.encode("utf-8")
+    def at(lineno, col):  # ast columns are UTF-8 byte offsets
+        return offsets[lineno - 1] + col
+    out, last = [], 0
+    for l0, c0, l1, c1 in sorted(spans):
+        out += [raw[last:at(l0, c0)], b"..."]
+        last = at(l1, c1)
+    out.append(raw[last:])
+    return hashlib.sha256(b"".join(out)).hexdigest()
+
 
 def normalize_task_dirs(task_dirs=None) -> tuple[str, ...]:
     """Keep the evaluation CLI's root-relative directory convention."""
@@ -79,12 +119,38 @@ class ResolvedTask:
         if hashlib.sha256(self.task_file.read_bytes()).hexdigest() != self.sha256:
             raise ValueError(f"Task definition changed after lookup: {self.task_file}")
 
+    def _instruction_only_difference(self, source, contents, actual) -> dict | None:
+        """Accept a recorded file whose only change is its instruction (prompt) text.
+
+        The recorded file's contents are not kept, so the change must be vouched for by
+        ``task_source_history.json`` beside the task file (written by
+        scripts/record_task_source_history.py from the original files). An entry gives the
+        recorded sha256 and the sha256 of that file with its instruction blocks blanked;
+        the current file must blank to the same digest.
+        """
+        history = self.task_file.parent / TASK_SOURCE_HISTORY
+        if not history.is_file():
+            return None
+        entries = json.loads(history.read_text()).get("files", {}).get(self.task_file.name, [])
+        entry = next((e for e in entries if e.get("recorded_sha256") == source["sha256"]
+                      and e.get("kind") == "changed_instruction"), None)
+        if entry is None or instruction_neutral_sha256(contents, self.task_file) != entry.get("neutral_sha256"):
+            return None
+        difference = {"kind": "changed_instruction", "recorded_sha256": source["sha256"],
+                      "current_sha256": actual["sha256"], "history": history.name,
+                      "reason": entry.get("reason")}
+        print(f"Task source {actual['task_file']}: recorded definition differs only by its instruction "
+              f"text ({history.name})", flush=True)
+        return difference
+
     def verify_expected_source(self, source) -> dict | None:
-        """Require the recorded task file, allowing only added speed_source lines.
+        """Require the recorded task file, allowing only added speed_source lines
+        or an instruction-only change recorded in task_source_history.json.
 
         Returns None for an exact match (or no recorded source). When the current
         file differs from the recorded one only by added ``"speed_source": ...``
-        lines, returns a description of that difference for the caller to record.
+        lines, or only by instruction text, returns a description of that
+        difference for the caller to record.
         """
         source = validate_task_source(source, task=self.class_name)
         if source is None:
@@ -101,6 +167,9 @@ class ResolvedTask:
             raise ValueError(f"Task definition changed after lookup: {self.task_file}")
         lines = _SPEED_SOURCE_LINE.findall(contents)
         if not lines or hashlib.sha256(_SPEED_SOURCE_LINE.sub(b"", contents)).hexdigest() != source["sha256"]:
+            difference = self._instruction_only_difference(source, contents, actual)
+            if difference:
+                return difference
             raise ValueError("Recorded task source sha256 does not match the selected definition; "
                              "restore the recorded task file before rendering")
         difference = {"kind": "added_speed_source", "recorded_sha256": source["sha256"],
