@@ -1,0 +1,3685 @@
+{
+ "files": {
+  "pnp_061_ceramic_mug_100_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c221e4b1d597cee3eba806cda499b599a1e0b1c76ab01efd010f738753fb7534",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e1babd4e74139b890803367a082b1338c8522bf856f872a6899f9b574fe39f45"
+   }
+  ],
+  "pnp_061_ceramic_mug_101_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9ce10325498d997c365f2369c1270ebacb75c0f13b1c0d2f346c117db6736b4b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "176826e9fb0c50eef08578a741bb828afd62e21c3917e6570625402996a66480"
+   }
+  ],
+  "pnp_061_ceramic_mug_102_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f6f7fa90f2c8cef17d77a99e412a7ac574b8f914456650ce6936c81d4ec54568",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2e7c8f7d60da1c70803f0e8a1cd15e9aca5e57ca7dda2f3f899c3aabbc271cda"
+   }
+  ],
+  "pnp_061_ceramic_mug_103_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "25cc20326cd9eca9710a468a53d7fbd623a13fda21f11d0e620f8a09f82be887",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "72f6aaadc3df02d63903f8dbbde76be88547854d760857b8e4636af77c56e4e4"
+   }
+  ],
+  "pnp_061_ceramic_mug_104_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f40ca2b7ac6b8fc5baba9a07bebaf24f166b9d0e439dbbf05a930856fe2f3f2e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8a49a6e2c4642198b09f9409dc253daa22008bb2560b094d3d26400e1c9d6236"
+   }
+  ],
+  "pnp_061_ceramic_mug_105_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e284e88c301eab2011ae883cd33d45b91978ddd1c598c823da9ebe4a10abf9c6",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9d9b449bbd40040fce5289373e4fdf79186f584c1368df964794e3d560b52def"
+   }
+  ],
+  "pnp_061_ceramic_mug_106_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "6371f4b73f53e79e8f76912721835c8c339bcb1fa4770cef91bc1ddec45db817",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1ac89a0f7e0f18102591e2976561b82e699d10de93cb2d92eb00689d4887102c"
+   }
+  ],
+  "pnp_061_ceramic_mug_107_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "621d17a33fc0a4af00a7a96d2bf00d35032fd85f264cbc3240f26591809eee56",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "70a8f60f729503e74d7641bb86c37c52ad55a67068d7e06b61f67d998709abbe"
+   }
+  ],
+  "pnp_061_ceramic_mug_108_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "eb1843d8cb5c78136315b97c619af19f7adcacfec38856f6cb5bdc30fbd64f85",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1697b61b1dee0ebfa7570be161ed5b1423b8117f4f6514952e228565afc304bf"
+   }
+  ],
+  "pnp_061_ceramic_mug_109_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d43a4a171582325c398ed443ef35c43f8b76c2710d9395841b204ecd09883ca9",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c1788a07052156783e78ad810e80c332f301b8573c1fe906c25f8522b337df07"
+   }
+  ],
+  "pnp_061_ceramic_mug_110_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d3a0a4f1b18bdb0cfd35d621b61986d190172feda3172bf8774b16dc9d944cf5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "973941a6b1de1a1c0663b20f8b4c3cd600f0e1e63099e9661f2eba6c9105e945"
+   }
+  ],
+  "pnp_061_ceramic_mug_111_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c496881cc9959ae1ff0674edb987f207f6691f0e0a4a6b3004f5206b15b3e90c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a5b16cac19936aa214468f6237a6559243c4f0dac57a15c382a3c54c9e59ace3"
+   }
+  ],
+  "pnp_061_ceramic_mug_112_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8463b0212679cc7b52944071d24e7eb06ccc90767fc9493ff323abf3e84ce041",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ff6941ca1f1ac5cca9137a3b15b7e1d6911756220ccc6d0c117352f5bf40f999"
+   }
+  ],
+  "pnp_061_ceramic_mug_113_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3cf12c970ef73843aabb4e0d1091ae399b6dce21593f0230bbfa4a642ac069fe",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7f8a066e278908e70ee83532ceb256059f0b1c182b489d211a0757e5a1532255"
+   }
+  ],
+  "pnp_061_ceramic_mug_114_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "6fcf4fa027b3e97785b974b56dff8bc6c8dd22c24d0e12c34d8d5221ac5d32ce",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2f85cb23ee6f6bfbd21268085ebce321af0aea2343b70d39f65257f2e35d74f3"
+   }
+  ],
+  "pnp_061_ceramic_mug_115_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "35305a36d1eb5f658ca2f57a6b433f9ff9ced440a3189ad3c0842bec427ff9b9",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "411a6311fdb535c264f1b757648a849f89fa1dddd7aecd8902121df4eaa330ff"
+   }
+  ],
+  "pnp_061_ceramic_mug_116_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "191be6325990c4967ae1a95737322e23c9c2c00203202b50d0a505d3aa6ef0b8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0f69b5c669565119e5a6d741aeb38baff4f64fee486c6b461a77dbb222d855cd"
+   }
+  ],
+  "pnp_061_ceramic_mug_117_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d253fb76b607640591986e8e9c46704d862775cd79b3223b48fd41c8dcc6b3ce",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "20bb16705f31c4a5f7b40b1e8c255e83f901db8ee9a3aaded4ee1ec124482ffb"
+   }
+  ],
+  "pnp_061_ceramic_mug_118_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2ed4d7a620792c69e31b7ef7fbabb95e43759130ffe63817632c120d88d79839",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "3ee2a03b30a3d3d43bd7c7ea1576ed6ab3bc9bea72954d981e3a011a1fc0668d"
+   }
+  ],
+  "pnp_061_ceramic_mug_119_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2486aac56cc70b066dcec70de83f0ad517c2df1778e60bbd434def1b9832c197",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "edb6a31e34b2f2de272d5a2e0c1fe145657f12bc6967e12cb7633d4674f6bc26"
+   }
+  ],
+  "pnp_061_ceramic_mug_120_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "48ec8b9069d9dfaecfd7fa5390bfc04c5ba5292743ccdd4a378aeeb7eeac01d9",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f6f71f396a9847586f3a977bbc53ee22d08ea0e373434b08c60c53360fe45cc1"
+   }
+  ],
+  "pnp_061_ceramic_mug_121_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "62f9fa3524f84b332f978b7261d619cf54ea6e38a1ffdc81d41086a9cc82c467",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a8f885837c4085c2df6e612bb2170f8a71c5673bb8e6c9cb3e08ae59e7e1380f"
+   }
+  ],
+  "pnp_061_ceramic_mug_122_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2ec65293905105ac811ea534bd3d3486af4ca00cd0a03f3c7a91a235398a1394",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "92b2b816d1380096e34748c6baab218357bb9783c76ca194c2f9c393f3d2169e"
+   }
+  ],
+  "pnp_061_ceramic_mug_123_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e5d5283597f9b3e2704eef2c7fd3e2a2ad75d168046fc61a3835e7cbe4be1a64",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "46b339bf65e20d9eee276ad033ef5b83693b9f422f20ba2f0fb65ed178a90921"
+   }
+  ],
+  "pnp_061_ceramic_mug_124_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a388f896dd14c8c8a67f22496631c917814aca0b4333fc6aefc8b54e046ae277",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "33f3524aa90218fc7bae75a168eaab443d5c18ef254361cab8f45ca154d2e381"
+   }
+  ],
+  "pnp_061_ceramic_mug_125_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4566f5cffd3e32b3c08020dcc92be78cf785039b9c232872ab07924dca2f52b0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "00f5781e5a6771a310cb36077fbfdf5f820bf2bf671457290e67ca86b6310c0c"
+   }
+  ],
+  "pnp_061_ceramic_mug_126_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f938058e90770b7d590ba870ff22f7f05eec103408820d67631cded3cc60d858",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "84eae34c63613b54fd25da28969816a8c4ad38a499df4817f0077903a45fa985"
+   }
+  ],
+  "pnp_061_ceramic_mug_127_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "efaa933eea847ceb08238b4368797b508ce5435e9c0f11c86e766474964d9d5f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1055dcb2fbfc0f1b3822b72948b3f3d8272c0d2bc07b59264628561fc5f54725"
+   }
+  ],
+  "pnp_061_ceramic_mug_128_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "77abe43b883fc39456d22e178838249713f8b80d893fbe8a03e19f6c33bec9c3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "78616a70bb07da5943a8affddf198bd835d072b0276c261bb141183e7ae17dc9"
+   }
+  ],
+  "pnp_061_ceramic_mug_129_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d8d8a2c50d097421d16ad889a808f1fa670ef07990af82b9df2827bd6eac0afa",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "68ae4c9e95e19f26e16f070c1468eb0288eb8016a1ffbc0e8a1b8c183e7ec75c"
+   }
+  ],
+  "pnp_061_ceramic_mug_130_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "abf5422477402228d3caf9224c004b1a7e550d8a1918e2ff362ffffdc6c25b31",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a934a2645845917fb0778abddddbbedc73f9e92d0a42b7cb2945aa0f2e24b2fb"
+   }
+  ],
+  "pnp_061_ceramic_mug_131_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e0c1eefead58e47c594f688089ef9dcb843517717276038a66e5662cbafcc730",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a71635119ea66b89e72d66a9db304b4a3a5c1c7225be91e7dba7480931bd148d"
+   }
+  ],
+  "pnp_061_ceramic_mug_132_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "723b95d899f73b98db6dcf6088a0965e9f91f7b1e7b11a2a3690d0cbcfcde65b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f986f276f0d751e49292d5c390cbb5dcdbe9ada493a82054cdb3ab097cec4c81"
+   }
+  ],
+  "pnp_061_ceramic_mug_133_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "72e5e95ea734d56a7b2879f42dea9d8e0a5d7f043ddf5ea47afa8d08124c92d7",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a84e2903b91f889d438191931d95940b4f95a3157d26e061eb04329f977fd52a"
+   }
+  ],
+  "pnp_061_ceramic_mug_134_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fc2c2baa0069ea38059f7975218e95ef6ba1800bdc99459770ca801848cad2f0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d3215051c9436aa8865168de264b4deb9d48b281e1d5f1387f098c720f07c6c2"
+   }
+  ],
+  "pnp_061_ceramic_mug_135_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "57dd8f72f81c8b66c2c4cdf1eedf59e43c349dce04d08c075204e36735e864b4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2cb2754664f3304b8fdf9206ba97116f832c771ba3b1267c00ce51a6b9d4ef09"
+   }
+  ],
+  "pnp_061_ceramic_mug_136_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "68c13ebe67787c6076e0f3aa5b71ab707ef464f9e1bb582cb86f5bc3f363cec2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b592e96208e32801b045c594db9593acedad9b49766e7248bafddd881345f116"
+   }
+  ],
+  "pnp_061_ceramic_mug_137_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "185378ddae6372a14f4543593f4319d53a0456d3919e2c43044a7bd5fc51385d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0fffe81833110f4c6c37d027066f0ca280986ce7c785cef155ca3794ed4b1ca2"
+   }
+  ],
+  "pnp_061_ceramic_mug_138_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3df5435308ebc6646a072e10f8a0fb554a3341a30439bac781978d45eebd9ad8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "26e13d057f70c42fc92f227c7a272f7dcb0aa72c4d8f6a3be5504d9a93a1cad7"
+   }
+  ],
+  "pnp_061_ceramic_mug_139_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "245200c81b5600d8bb62b1092211890bedb93e86df7f01d665fb311f0ecdcb25",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2ae47bee935d6feb7d8381528c48c81fcdb807a0ba11053a227833e1f93911c3"
+   }
+  ],
+  "pnp_061_ceramic_mug_140_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f4a816c612074141c0c453f757665dc12fc358ea1ef3a152f347419a76a44fde",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4199ed8a30d3c87555448f4aa608d5349d5747b12ce641efc018d09f34ed331b"
+   }
+  ],
+  "pnp_061_ceramic_mug_141_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "57434b54e6e8d8f61a38754ccf15c4177559604d990a67192a7fa297da1ca780",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9eaed60d5d40da6e36808d93812d93ed908a452382fe8409aaf8170ef6bd79a3"
+   }
+  ],
+  "pnp_061_ceramic_mug_142_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f2c0eff1bcac5ad775ef60e646e236be911c4bff69579f5ffb544c8770a4dd01",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4dbfe0515c2f983f337a778d39526a8ab1112359f0b007be4aa0c75f6e32444c"
+   }
+  ],
+  "pnp_061_ceramic_mug_143_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "31065042f36c525f5d934194e651f3bc3ee4b36b4c14175d01ca39af43f367ed",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8198748f6d864abe830802bfd94be759080dbbf7dadfe054f5186c25008c3213"
+   }
+  ],
+  "pnp_061_ceramic_mug_144_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "86728b0b37d6f9b14f14704cc98233c6238b63f292f173c4d4fb7467212ce42d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bda1288fea7de5000760dca53002b76ec458354ba184a674e78955edc4544569"
+   }
+  ],
+  "pnp_061_ceramic_mug_145_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e5d52617070bc287d6ec3668b7590ee6c549f1d0271165b4310415fd084b7075",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "69db6911b8dce86e2b2323891d680f442289157b397d36c0b3a2f7e0abf5f1ff"
+   }
+  ],
+  "pnp_061_ceramic_mug_146_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "032265e0fd24669156bf9eb7acc232a9166f0e30642659d3c7a9df108a1fa077",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c86f91267ddd161b9bdde855173759e4a3c0d79ce12d02e1dc5fa8db9c9420c1"
+   }
+  ],
+  "pnp_061_ceramic_mug_147_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5496b11f52d46df8d5fd3248458e239a88507e1f2d717551b18e3e188a09cf9b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "35724fb6da76ba0695c0e34682b0c9485971d1d8c224cffc46385583f8af64de"
+   }
+  ],
+  "pnp_061_ceramic_mug_148_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7066fe305139c97d2b495a44a23b0c5eede6f7bc00d1a8c29f89f24d57563df8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0d464526ffa37486c6b4c8fcb44b6406b687067e1322b8f52dc54a506664bba4"
+   }
+  ],
+  "pnp_061_ceramic_mug_149_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3b44a104dc5dea00e6dcce1a462a4d492e0a62db695b4f9d92661723ff5ec717",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9b3a254fd5dce74bd014e50e57866f5163b9e1c5b25ad239f9c42af6f27bd7f2"
+   }
+  ],
+  "pnp_061_ceramic_mug_150_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "275574a6df4337c4838633077bda42b91edfe6994c5003bab65c0bad6e23e797",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2503805ada155e9132a93a46b539c9f941cdb804131cc3379a4d569e21fad834"
+   }
+  ],
+  "pnp_061_ceramic_mug_151_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "74d2d40bdd72ae233427bb45c07a1f9654dab1bd8c6853945b6cf5496a99155e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4a016fcff8c6af3f41da9c1f38489d02c27cab978dcf24f0fd48f700c4a00d97"
+   }
+  ],
+  "pnp_061_ceramic_mug_152_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c2356c2bcf9384077b82b337eb2db66210d712233ffeb96cdb8c85a930a59bac",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ee13e5dec0f9e5090342f717d573d7758f4312cf9a2808f8b74d2e10aacfb462"
+   }
+  ],
+  "pnp_061_ceramic_mug_153_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "039c36dea0cd50b93f409b0ce269fd7dd76514f799dee60a1d8d3904b1bcc5b5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "43b5ec016e887e146d2dc5e91457a587cddb053ec16a90511b4dad87631437a0"
+   }
+  ],
+  "pnp_061_ceramic_mug_154_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4a50bd9bdcbc2ec79322ceb7c6dc7b0624b4ae09e98f64aa5d74d5a81f747538",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0de1d778e12d928d92892ee70d513a81ec1d84196bb1f831d79642ac28bcdda0"
+   }
+  ],
+  "pnp_061_ceramic_mug_155_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "659c8eeaa64c74df728a5ec51bbfb18a829cd20702dae8b7a7f85c7a754d20dc",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "83f2993fd327af068ba5162ba1791d87d5a39e7a988ce7130989faab48465e00"
+   }
+  ],
+  "pnp_061_ceramic_mug_156_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ffa93b7ac37aca5770b0b06b76054e3ecb6aab4abc4b21e98780419f77a957ef",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d14414358ba9e901a5cdac732a0421750edfd69e2164464e7e8670a9a3cb192d"
+   }
+  ],
+  "pnp_061_ceramic_mug_157_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "745b73ab2c1bbe5855151602edd7c1433828d6fb5d8db324ed5fad36f773e6da",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b19ab3da3d41023c02843a43369f11cbabd9600f41c3d8d3c7a50b1a84e50af6"
+   }
+  ],
+  "pnp_061_ceramic_mug_158_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "275b1d2c2104ebf36892856226c3bb7a18212913c1f052477fe25f09f273c6dc",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fbc9ad4f2bb7670b380bb2554245d62e98c2f1c83f7e72999d6a247f38c5a417"
+   }
+  ],
+  "pnp_061_ceramic_mug_159_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "06fada7d81eb120c7651313ce92fb8ebdd77ddecbf33b024034af0cf8dd79309",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7aecfa297b63ce3991ffa3f7b8436a50d1a3e9c853fc9ecca5b25a6c0ea87944"
+   }
+  ],
+  "pnp_061_ceramic_mug_160_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "275108f22ca772a52adef0c4a75ab79f8e5631c5f13b3f38b5c41a375f6e6648",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e36d2d279738d6f35efccba9c81db477c2dc0e4c1e2031b0d2a6322862f6a0cd"
+   }
+  ],
+  "pnp_061_ceramic_mug_161_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ba4ce88bcd50791b63c95cd6348bb18e79bc996489c592160928f65989c50891",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a40cf77efdc00c36f137d993949216334d4daf7c33787b539d904b7a0a8fdf80"
+   }
+  ],
+  "pnp_061_ceramic_mug_162_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8d2b9577c03d9ce55491c728d68f5ad7dcb333bb22bbd30853caf872b1822e26",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "72ee697197e4f456d0a1d8d8bde310a25cbb5a10ac44d1660f05d81b0d7f323e"
+   }
+  ],
+  "pnp_061_ceramic_mug_163_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "98234df32132b3064289fbcc9fed9e4da7612ddb8a1720ee9f31ed3d88477d59",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "66dad1e36165fc91d232602c7a481f8975f4f90c46e04e8b2058e38c6cb4761b"
+   }
+  ],
+  "pnp_072_megaphone_100_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8b30da92cbf51d296393614dff9ac64e165241d286599bbbb5a74611593d2592",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "52dfea825951ba5924ece7ce738e305b8337a9173fce252afc4e4d46ac0b7f5b"
+   }
+  ],
+  "pnp_072_megaphone_101_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fe04b63a9341b0ae8b9fb9d9665578e87ab0371cb257ca5b214f782a660a88d7",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1f1ae37fe7f8600e1426b6bffdacdb4b6e8b4718a6e3686aa45350ad4e66bcf0"
+   }
+  ],
+  "pnp_072_megaphone_102_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "65422f79d969a5185584812e48c3048aca2a92c9ecd91ec448ec32bdbfbc0667",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6b2e7a7b7c76822c730a79e8b825d62983471965800943ccf54495f57b4e427b"
+   }
+  ],
+  "pnp_072_megaphone_103_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d612f95f79700a63913de0d3bc3cf6e0e22d38d1b807bcbd89efb1d50ad40eca",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "937d1e299e631b71a49d4af65d4d0b1fe473455a0440faf3e27094dd1d2173de"
+   }
+  ],
+  "pnp_072_megaphone_104_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "cbc71d1c5a61b12d22809a8359fc565c99bada43610237666f766ed2dfa893eb",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5a85d1a3bb3cb5f45216c62a93b938fca13893e234f42982e9db629a1a2825e0"
+   }
+  ],
+  "pnp_072_megaphone_105_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a8ee7de6f62723f9e0e2f5fde6b66f255fc9f2ef791724f687205ddaf430e0e0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9819f912391130e782cf8d455b1b60e961e1b21022d1742f86b9e66c871d526b"
+   }
+  ],
+  "pnp_072_megaphone_106_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9b765d91ba119fbcd62097a0593bd9fa6af821d205754c30c873dfc4def21a9d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d16849e91ba4925d4cda0c0fa99db754bf89b6a9eaf78e6ba7ce96c04dd692b5"
+   }
+  ],
+  "pnp_072_megaphone_107_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "962dc25a8d380bda293f4f9bb4cff76a95c51dd6be574e879a71815eeed67390",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4c2df72615c0fa6de87c27e2137175d50df8f492ff8566bd39fd2a96a285a3e1"
+   }
+  ],
+  "pnp_072_megaphone_108_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "20fdc2dbfe10d68129f923394a29b67230b5ecfacbb0abc028cb26f1b69f3a9d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0449e1f6e7d7b25c7fd901bd6c9598de3992599054eb61140006bcee862109fe"
+   }
+  ],
+  "pnp_072_megaphone_109_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b491d8478ab14eb46d6f511a013d5923780c9231e9b629aea8c4f0b914de589c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "77884e0f64ddefec195f131153647ea34003cbe4d63652ec58d3e63c819c1e07"
+   }
+  ],
+  "pnp_072_megaphone_110_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5a69396042150e36773f2306db08ad30876389fd4d5af50763e2aea1000f28da",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6bce24d0ad153965e1dada0f9b0385090293c616e9606a2a7c7b7feffdea53c0"
+   }
+  ],
+  "pnp_072_megaphone_111_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5b0846433261b4199cbef3e812edacec67fd8ecef7d1e52a2dfd4690c804d0f8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "600ee2e8593b35f5b41be861f1834779fea061c2491777937718b7556e04824c"
+   }
+  ],
+  "pnp_072_megaphone_112_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "bb91bf1a74eb5c2dbe55266a444fc6394ae2342026e2e9729292c065af90f06e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9de74304b81467c6418b66065acfd983346f551c146a9ccf248c5c098e2adf41"
+   }
+  ],
+  "pnp_072_megaphone_113_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d5734598134a9b0fea681ed44847732eac695637fb5795f151fae2a0044c0946",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c198230bd8e03e9cc0d94c4ea13507b165018687c68aa69ad5a89c1352f5dccc"
+   }
+  ],
+  "pnp_072_megaphone_114_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "dd2a14e7d6ef6456744742b409c6a09b38a7b56b760cf4dd6f238adaab33fa17",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4f93774692b0649d9a002d2bac1d29401de8185507f4dea81ce2a821c16efcaa"
+   }
+  ],
+  "pnp_072_megaphone_115_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "068b2f34ec6d3c00b29ad5a2ee5f5c7868e3402f9b9037c54d98e82de4132cb9",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fe56e91b61cbc4fb62af308537700853364ea7b2e48119304cb0dc7eee0db150"
+   }
+  ],
+  "pnp_072_megaphone_116_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3c7d06b5a07f13cb5788e0d4df1f093936ec179ec449d2105d4d16a54fb9f632",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "88637c117bc7f63e72fdcb6d37854a418df40964089491020e09d29e591ccfa0"
+   }
+  ],
+  "pnp_072_megaphone_117_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9ce0668cdb1ed72b1df494ebf68e02ffe86ac7645e11b8b590b44819282c233b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a26e6dc3ce9d0d59312204a0d9baecd39ba44829d036cdfb489cd06838e0f0bb"
+   }
+  ],
+  "pnp_072_megaphone_118_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8a806036a4c9b49579c7e0f28a309c6f221162a662f6f5bc3f1364e4a6f6a9f2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e8e143246e943ceea335c0438344a0333e29e14c571e461dff9671c0d3ff001e"
+   }
+  ],
+  "pnp_072_megaphone_119_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ef2f60345aa0260c9d4890d6f542903c04ed1f0ab41239bac95c4ba43f1d3f1b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5c1ec5527c6728c64c26d24498f4f4d48f9b78ad303cd4076232128320d82340"
+   }
+  ],
+  "pnp_072_megaphone_120_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "cde6186c037ae6abe8ef55b559e5cfb77a26d3a70985d5e4208bc732e094209a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0042dae8dd4832e9a1ab796533cf16f98104d06029438c221867ca9d0c141298"
+   }
+  ],
+  "pnp_072_megaphone_121_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "439567623aa716e85f8a97507b9b58e928d4290799c7d592ac57e8aaafd09b66",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "df26b3a2a5ae4219d62fbfcde5137303141af69b5ee45d4d90b6c2bf4e3b71a5"
+   }
+  ],
+  "pnp_072_megaphone_122_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "0a98feab4ff1b2aed1e1db422be4f557cc2421e64c991a754c25d3088fb8fbf0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1f3d26a3ee8c4dfd6963976aecd36a55a701f8b935350852accc2873ce960928"
+   }
+  ],
+  "pnp_072_megaphone_123_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f3bd713f3b0ece1ace31cd8e9fd2121471adb89d9df5925c9ae0ea66c1923430",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c8bcb8cbad797de2ad1ed92876bf86d507ba82734dd5e948441c5716d2540110"
+   }
+  ],
+  "pnp_072_megaphone_124_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5992e5c9f71b56ffa7cb5853733b8be2531ed0711c8c609048a43a3c919907c3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "788f40b11e8b72c165befe6565f341febe53095b60319d0d61e4d1037aaa170b"
+   }
+  ],
+  "pnp_072_megaphone_125_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "94b1e876092771ef6f5c6482766327a50e48a85d3b15fb82e17156d942d16150",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7476b7acbc122cd324267d38d23b521da5b113d6d890ad6f8aae165cef283e0f"
+   }
+  ],
+  "pnp_072_megaphone_126_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ea498f43902fc2e006aa6249850b3768cd24cdd4b3be9aecc6f11b12a0400e84",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6a830bd8319a0b1bff0cb4118d0578f76b2f97e774840dc3e517629da9317ea8"
+   }
+  ],
+  "pnp_072_megaphone_127_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c879dd22d8d74d031c183d65d5fccc38c319ed2c32498a651082f19019534f7d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "49bf4d08bde893e8dabea5d14d00a981f040cecaa88c12f28230cb593a82dddc"
+   }
+  ],
+  "pnp_072_megaphone_128_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a476718d70567066c68fe8108ed857e6a55d4e43e8cd67532a5fd2e743c976f9",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "61fda33d6d466d45d75a76af4680589e80220d6707223144200fb770669b3a50"
+   }
+  ],
+  "pnp_072_megaphone_129_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "50b6b1119d4843fb28e03ee2504509a86cf1dffea8e0f036770c5c2d89123073",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "db2280ec8f48558c4c59e5446b547fbd379c34f0ea5d138330a335f7e93691b4"
+   }
+  ],
+  "pnp_072_megaphone_130_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ccf1e0598f972fa19ba61e852abfab44f1b2281544cc738b60feb056217a0baf",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8a3de586b9c05436e914a77046e678b89feae616c049dc84ab41fd171319bb54"
+   }
+  ],
+  "pnp_072_megaphone_131_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ba8ae4459abdc06ad2f1e04b218faba8fadb867b00063f179e19877799f7b22b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1b3b6822103515d68b75c715df0fbcce27380cd598d107e7d3fa086e8afa8f38"
+   }
+  ],
+  "pnp_072_megaphone_132_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "457442d0c42e259399dc782d36ca2548f8e4fb008e143199bc885e56cd27ebea",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "868ea8bc9da7bacc4a6cfe7d5686685ad1af4ad5ef41f5cea5e8daef331b9df4"
+   }
+  ],
+  "pnp_072_megaphone_133_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d72e46a4d4a9dd84ba69b6e311e4ad114b8cc7de8fe51af09dfa3efe8aba7328",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "94e14b702bb447d2fb559f4fcfb0787d6370eec16692d4da67cd8193f508e7cd"
+   }
+  ],
+  "pnp_072_megaphone_134_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e349d4457183b6fc6f65b16f1ed4c8b68c798106c63ba0e8ce6adcad705d7c8a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1b6bdff6884654095aeed53d384f2867102ce9068e74537757453d8fbc976753"
+   }
+  ],
+  "pnp_072_megaphone_135_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fc5cf8c74d1ee431435424197af3ee3c20f04cdcb9ecd42c4e54c56d96b2414e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f3908881262e67f7ece96ce1477a129e95cf9b58fc387624658829b1ff61c8bb"
+   }
+  ],
+  "pnp_072_megaphone_136_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a2c2348aec75042f1bb3fb54945e06b4401b579173129b58a3a8cd2730b3a57d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9dd27bf177e740659cc772b780b328002c211b3349af9b01ec19ab6f7531d040"
+   }
+  ],
+  "pnp_072_megaphone_137_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4fd872eb5a925ab1d4d33c6cd72fcbf48fcc901cc860989051f359bb7c26045f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "eeaa39a674668a1a7293aa3579896b8492eb57bdab415f59408ca96d32281c65"
+   }
+  ],
+  "pnp_072_megaphone_138_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "93dca21431e93cc3cf62c0a66507b05ffad671e7ab4d087f696c75cbe06c7190",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "48acd9d9e29a831beff4d2d0d1addd9f407a6b668dfb5d2bc9bc0c7d9471e4d7"
+   }
+  ],
+  "pnp_072_megaphone_139_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2778eec46dce235b3ed0f642a67c34d03325146d39f0c2b0a292270eca07d089",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4bec1c6c632faec2e6345713b842a1afedc828d42f15b5ef89f3eef4c9d1a4ef"
+   }
+  ],
+  "pnp_072_megaphone_140_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "35dcdc7e2b8f776dbe72a6b5c0bf2e26f9272d414be1360b6953a0e0a9b48dc1",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5e447c9e2e12f5979a5b74c9c4fff0b982adcb307e5914d29d335f681075aa07"
+   }
+  ],
+  "pnp_072_megaphone_141_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a219c7819649972fa52ca8faf2c510234193dab9d2b3f92d4fe331b3a39b84bd",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4bd724a2bfe4cfc90f9bd08b476ff37c78f6f636e9d53bce422fbcb3a5072331"
+   }
+  ],
+  "pnp_072_megaphone_142_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7b6ec38f3c4c2ca7a8c40e80067286064fbe63013ed825c08fbfd534020096d8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b8cba6e8d73ac4222318aa6dcac24685bd959616ddd7e405753d40cc95fc7c09"
+   }
+  ],
+  "pnp_072_megaphone_143_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2b0b7090819409b816ec8613bc629e94b5dc727314864208dbf3a7e162e19ff1",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a509a72e18da52234f5f7721a639ce89163bede34c2fdd917fd2fdd5b07801b5"
+   }
+  ],
+  "pnp_072_megaphone_144_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b25b3422a71af6e14310fc3f074d711cb5668e4190a2737b23590163e9035cdb",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c73a5cf3cbc233ad644e0a2b119a00cb0985bac989dbe9cf1c4e9cc8ed297736"
+   }
+  ],
+  "pnp_072_megaphone_145_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "360184a19b05d009699c407534b2c5e0b5320f5bdc3998ff14e48694894196be",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b236b8a397c0f23ce72395c8212c0bdce6635dc5ad4edcb14126fa6f9dcc9e86"
+   }
+  ],
+  "pnp_072_megaphone_146_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "09962ac13bdc725c2b16527c8f98e2eeaa93423f40198ce2022b47633d7795ed",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1b1e09637b055907f0f5ffebee8e004316982ae714fedbc66f08042160928ded"
+   }
+  ],
+  "pnp_072_megaphone_147_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f3dc82c13ea7ddf59c523c4b1572db5fef7dcad2a64e8783eacd40eec792104e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "29d1e308b1dac3750acfb311e0ceacb2eea28736bb5d5bc4af2e09762f1235b1"
+   }
+  ],
+  "pnp_072_megaphone_148_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8addb5d57fea07a02ddb79f403e94ccc2e76e1df3c9339f516dde3f8c8fa96dd",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "109acacdbd74baa6464a748899c606bfdd74ab4738e5826d994e90022ea4510e"
+   }
+  ],
+  "pnp_072_megaphone_149_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "72fd58f451cd0eb01a08caa33d801052e11bcda58dc8f1b4e29073ad526309ea",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7fc5059399b45a6bb5cca90e749894cc7400fbf591c5bf2b3c509a89349010e6"
+   }
+  ],
+  "pnp_072_megaphone_150_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "336c14d15bc27525dd086b748b8a960096ad62c8278f05e95db530085c40253c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8042186d9c9c9cd723b3c24e8d66d7f1e949bdf6c716d5fb094acffbf3686964"
+   }
+  ],
+  "pnp_072_megaphone_151_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "496c5e215118495c9439dea0272a866cbb7942dc80b1d4b4b5aea201361f500a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d49d4e141fdc451d279346c608664d622fc6095ce1c273b58ad8467d2dbbc1bf"
+   }
+  ],
+  "pnp_072_megaphone_152_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fa417bee23b470b7227af5648b7583f15cf42c84d38e3395d6900c67f37424f4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "85102d7ef637d1b1dd067a02ec5cc59708d14e94afd4c456ced13070ff43dfa3"
+   }
+  ],
+  "pnp_072_megaphone_185_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9374b48fa8a27bfc9617facd18f2511b14813b1e5e4e9dbbf57d81df0f21ecd5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "73db2315998d287c4adc0db06e13b9fc3793343c2a65e0569d113a858664f793"
+   }
+  ],
+  "pnp_072_megaphone_186_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fac61ba62939235fbeaab92976efc9dc630a7fc39c138915de5ed4bd632111cd",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7a9d5d2b54348a57fb473b6d283e04be6889e127edc8efe4b41b341d9d797e02"
+   }
+  ],
+  "pnp_072_megaphone_187_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "24fcd03add2540701c44abbc4e4b9a7c8b89048e27e582ea4c30141691d94481",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "88521a0a8dace329d0007a6d4c04064c5abd52ec4ef4ba5acd27331eb76a252c"
+   }
+  ],
+  "pnp_072_megaphone_188_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3ec463d707117eb45db7a68e105d6aace7ec41f8cbf1602c5e0745727b23bf27",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c40c1c2f4690934517f22c4e3997e90a85eae11520e513cced7b514cc3e05db7"
+   }
+  ],
+  "pnp_072_megaphone_189_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "710002669997e81915cf48beebda4b1adaeb2bfe87ba077094a7bcc68bc8d2a5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8cf06dea1f0985c2b9e64f8b4689682baaf41a50e4c0a1cf522901659ef975c1"
+   }
+  ],
+  "pnp_072_megaphone_190_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "137fb8b352571ce4d509cc325b929b9e79badb4b6d15d469888d240d2440fa71",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "170e953be1f85af539f3752f544a18cdcefd7a4e46b2a95bbf30b92fb308b5ec"
+   }
+  ],
+  "pnp_072_megaphone_191_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ea1fc218fac73393fc819caa6f262cbf1b32eefe7fbd6b062c8dce4a099be1d8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "68ea71d1f9afc738ac4097204212cf64fea8c6980e4b528ac360e85854647e47"
+   }
+  ],
+  "pnp_072_megaphone_192_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f72da15c075ca2d7ffbbe7a00b1845d54e7a099225ab19021fc9203ec5c29290",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b7a7c0101cd8dd6042bbbf73975bfa67ba1cfb45328c3f88fb58d9ffae112e0b"
+   }
+  ],
+  "pnp_072_megaphone_193_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7a1abd9285651391d2819b2678cdeee7b52b5e8454820872b684a8e4e4099214",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7e044324d879ef567084c53e76aed2a2fd01d612112415eb93d444446b24c210"
+   }
+  ],
+  "pnp_072_megaphone_194_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c6d1d07e33cad51eae42c92f6ad96f0e4e09f97aff8f482b0df8065c275564f3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6cc02b0c7064e17922b21bd21e2ffc3541a3566c90d9576eb33736d6b7b6544e"
+   }
+  ],
+  "pnp_072_megaphone_195_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fac5979b6c9c84e76fddd079d04bde1104d8d438a74453399f5f9973f87d3d5c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "66fccca1c1f65de6794d657676882c126d2c199c01fbc2d7d5a8d5bbc6d9c6e1"
+   }
+  ],
+  "pnp_072_megaphone_196_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4251c19d1bcd0d477d97f9d60b728e5f8250cc7906001918ea506645ecf77cad",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8debf8b8e025794ee0efbfef8337077dba1b85c99764e066d60ca18b3e7fe146"
+   }
+  ],
+  "pnp_072_megaphone_197_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7aa206e274669ff8ffd9abdcf34a5ae2ec842b3592b9d78204817f64705444f9",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9939a1242afcf9de9771a1b1117b01c8e85867952981ec491d1f4c53ebb2d7b8"
+   }
+  ],
+  "pnp_072_megaphone_198_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a9ccb7cf0eaeb311e6ed8a965042bd626faade3e9fa39ffffbc018be344955a5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "206f1a05273ef949723c01e3a1328950f0bf05c65ffc72dbb36661a5d334ecf7"
+   }
+  ],
+  "pnp_072_megaphone_199_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "db3dbbab8d7fa09cc132dadfeb7487a36b671785ab5a4fd461c5f6653cfa9091",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4ede3d287e0b4804e2378a85eee35e0bfd584046b5610020d2bfd19329c1ce5f"
+   }
+  ],
+  "pnp_072_megaphone_200_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "cb2b35fcaadd5b14e65db0602149d64da8dcd4724b035a6ef208cbaf3ca3904f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7d29442e4ae92e71cc5e77ccf2a9c842c76eef4585d599c5af423dff90bc39ce"
+   }
+  ],
+  "pnp_072_megaphone_201_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b521358a6ff7c7ba5686946f9192bfc142ee7b61858a73a5059c348770dacdd5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e47dcfbfe2285740c48d2e6463295cf585f8516e77778f4d3a93e1b7156ba9d8"
+   }
+  ],
+  "pnp_072_megaphone_202_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e45157f16e3c381878d4e1b07a28ebcd8540d8306aece6657d40c6e98fb856c3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6321edb13be17158512606c62cd463d13c7dc7bb9a7399ab70134cc805dab590"
+   }
+  ],
+  "pnp_072_megaphone_203_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "61c828608fc132bd27b6f2bd5f1a665bc7db8baeb48a642e1c2e0cae238bd20f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1c3ca4a5ae994e4d59cbe809813ffeb18b147741522cb4d32bb36ff544a82eb8"
+   }
+  ],
+  "pnp_072_megaphone_204_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1a4f2b19ae9c98b9165e7e25fc46553c52ee4ccc506488dad2092773dd80425f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "02db12506458f024f27905ff1259c70365b9ca224c0960b60c090a8f69b70224"
+   }
+  ],
+  "pnp_072_megaphone_205_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "cde38ffeb656f4baa8ea2db596fec83ccc26a18c860c9ac97d6c606d3d09d59a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "3999d77fb84283c013df6f43b2a2b255abee43b4928704c4cc8962d22894d161"
+   }
+  ],
+  "pnp_072_megaphone_206_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a6064f6f25088cb4440fdf5fb27cdb6f7ae85afabc30aa165b5b5ba063277466",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "3d298cceab3310f7416d869c01f3500f99a4fcbbdc2900da676a26106483ebc6"
+   }
+  ],
+  "pnp_072_megaphone_207_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d400b5225c6e63af5e5dbb503208b5c1dea8ff0b83aa65e36065998c3747f5ac",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a382d0d37319d716b9c6be712217acd2f0dba1c0d13027734324284591f53034"
+   }
+  ],
+  "pnp_072_megaphone_208_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9a6f8afd848959861e52431cd0e99261c0e87d77e9e401e88053700c6f909cd2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ea2e56b75ddc5f3897afa728ece8272a3917b4ddf919224ce4cf44a0576de4e5"
+   }
+  ],
+  "pnp_072_megaphone_209_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c733bf5f145459d7694c7db5e38e47be0acae8799a8555adf706e74d2f1dce76",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "511c245531e362009c303f607198999286612f1fa997b422d2f55881871e3cb6"
+   }
+  ],
+  "pnp_072_megaphone_210_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "84b57e79575f2e5523b395450562c6f4b765fd2e68926aa578cf57989f66aeb9",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "3705fd932c7e44cf0d89a3ceed5a85361f734d9915282626d00db52ba4623b76"
+   }
+  ],
+  "pnp_072_megaphone_211_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3358585956fd7bc3e7814c76c66d41b7ff28574fdc49a89732f3d420d7e753d4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ac7e095cce072de57f1175f6f66dead294a64a27a3d8e3ea00b06a19ce7ea043"
+   }
+  ],
+  "pnp_072_megaphone_212_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "35f59c2982684c65d4aa270a9da98d7b1f78c07ac020cd72058de7705ad21c1b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d8a53d2f888eb481576f7057326b9cdc792b7722eb7bd687b038155cf0c6d789"
+   }
+  ],
+  "pnp_072_megaphone_213_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "077ea933bda147319e8b74a9d8b83b9ce3b0f81b8b838a15835f9470cdee7aaf",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "eca910da539eab8a6ae5d5cbc0210df805fd657c114056ca3bc2d59f4bed1335"
+   }
+  ],
+  "pnp_072_megaphone_214_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "24204c5ce15a017d02a9783ea69b7699550e85a97a1540ec6156bb388848e503",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "dc4d2f1c3e892e976b5c044b1e0af934542da5a03addbd7c59d317bf6cab97ea"
+   }
+  ],
+  "pnp_230_milkjug_a01_100_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d82ab0b74c12c0e58ef88eda5bb90e7a212f3ab0a2d45912102419d96044882d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "46cd87d01cee15d38ef3c3517ef7d57387de3f159d13e847be3e076ea69552bc"
+   }
+  ],
+  "pnp_230_milkjug_a01_101_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "83083ec8bdffd8aceab6783c4f32529411c090afab7d456c70dbd4008ca00d1c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "3134c2e19e7c5309d1577db9639e3145ed017e340ce5d9a8a7eb62ab503dd639"
+   }
+  ],
+  "pnp_230_milkjug_a01_102_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7ce5b0e9c40692e2d075916ff2f6cc90b20b7d70bee04a9d83836ddd6ba31f4f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f60c567bc07df7b756841c8f002b2f284d117e1c60a28acf2fa5f66bb4f062d2"
+   }
+  ],
+  "pnp_230_milkjug_a01_103_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1afdb34806909614143eb4b14e96774227316a4fee8ab0078415be00f881d6b1",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0e16c1b439edffb74b0b1b441c1a9b3b0352484e43f9bc0d823374f6970c6521"
+   }
+  ],
+  "pnp_230_milkjug_a01_104_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "969892de1b21590c9add949d132e5e4bf16beb31eaa67ebf762e621abac717b6",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "980f7020db7b2c8c71330969b5dc49ef72ae40a6b63871a7f8fa7753f38d85ca"
+   }
+  ],
+  "pnp_230_milkjug_a01_105_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f9486c823b8f2bc47b1ab86eeba1ea954fb56ea3946b37e10741dd1dc63ab339",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a1a097c2d055f0504ff52e3473665906888045632bc87c3abc93c887d678608f"
+   }
+  ],
+  "pnp_230_milkjug_a01_106_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "759e7841ad8c2b7915719f1aa9a40681440ce310b1ab6c61c7e9cff0d917a735",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fa10630fd1d7159bd092a22a16189b26c461365f8e2276bf9be68298611f8e11"
+   }
+  ],
+  "pnp_230_milkjug_a01_107_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "73bf9f3ea2c27fc96fd20fcc87af9ed3ab2e1cfae033bd038ff8d28c7185b82f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fec321d74cb9c657b7fe24e2bab0f647b9d8248d7ba439ceb0c12028490f5f24"
+   }
+  ],
+  "pnp_230_milkjug_a01_108_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1e2a120cc97d1e7fc30348624d0c492c60e48aeeea01d2e5f75b65a765ec17bb",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "64aef47a856acca30f8f8fcf9ec2b68f7498eca03611b09991c4e9001cb656f9"
+   }
+  ],
+  "pnp_230_milkjug_a01_109_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "acb9958b03f59e682de16397b174659c5d42ad69df13d1acd2ec9d9d671e51a1",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ee61ee5548f1fa46ffa217874a6aedac891874b923c6e19e098ee291816c019c"
+   }
+  ],
+  "pnp_230_milkjug_a01_110_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "09fa7cc812554bbb7583467d9db7459c59266be033b27df8181ca8b23ed39df2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0e94096c77747fdc85c7ddae40b0bb12cf811845a35a9fb8f06eadcfb998e682"
+   }
+  ],
+  "pnp_230_milkjug_a01_111_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "998e067768fdc2d24220dbd95e7641afeb9cf1c96e078a436e3f1449e64a16e8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a2197409b568cc77f0cb49f7aa0678c239aca87527043f0e61f0fbb052e24618"
+   }
+  ],
+  "pnp_230_milkjug_a01_112_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e0fc37dd4cb031a0d3710ed5003804f33ad3828fcbee4ad44d91a74465831a7e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "911391242aa61960fd456742dc5f0da4d9ad26855f3d3c8f0395e546ff08eb09"
+   }
+  ],
+  "pnp_230_milkjug_a01_113_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "96e5b18070e1794e5265d278ff8d890a15d5c2cff45ce9393341e70b3e846088",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1323dd25bc6fe65183edb7c0c7b232b3e6a64951c0c02d54cdf7f20755ea5b36"
+   }
+  ],
+  "pnp_230_milkjug_a01_114_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2147e25f18b9b25d05c59cbbbc95dcc2d09b50e4a1382963818478f17615cf02",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f2915ec544108bca038ea5a1aafa8b80d8c1b8b3efa2cbeaa2ad924ae02bfb75"
+   }
+  ],
+  "pnp_230_milkjug_a01_115_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "6b6ecf2f0c02955fda65dbcbfc355a378dee9981c45bdb701cfb930a5edd8d2a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e8b34fae986f1e1ae668916fb7ebecf5b5d581591bee226e3a9b79c30b2aab14"
+   }
+  ],
+  "pnp_230_milkjug_a01_116_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "322a0f586f471dec2220e5832bb69c309fe507efafe197ef2916f9146a50c341",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "46e82f495e51922d3299c4726bf46122125489e9779919be24b6c1e8187cff03"
+   }
+  ],
+  "pnp_230_milkjug_a01_117_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "421bda8abcfce79968976aba3e27db820971f6ef1e31eada542263978389f42b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bf150bd1e6f4f2e53ff3539259e6caf98d56818275abe555361b62eae8e927c2"
+   }
+  ],
+  "pnp_230_milkjug_a01_118_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "59e1155384668cbfd80ab1e552b54295e6e315a12cea3733321d70dbb38ce444",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "dacded887ce2dde7e4bf2ce1d1892571cb9c50217799b8a6d6a4b3c263575bce"
+   }
+  ],
+  "pnp_230_milkjug_a01_119_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1d5338b5b5428fd95e592b68a38c402020c2c95912754028271ecd8947af2797",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "75da16baa2a58b46e5ca53c6382b19f4a160e41b6747ecde6e5856f23e655e44"
+   }
+  ],
+  "pnp_230_milkjug_a01_120_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ad269efbb455cae500e769e18484cf893a5effdf7b1cde442749e73345ddc51c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8586b8d01e025db218c517e55c04361a955f14996d83a17692ee3a74a4bb257c"
+   }
+  ],
+  "pnp_230_milkjug_a01_121_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e28d24587e2709e4bd0e5d99cd29fdfcb0a45d34b3030b4e91f43482355050fb",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a67f3740902c4ef6b540ea0a17db32deee280973b2d84a76af58c579986f8a56"
+   }
+  ],
+  "pnp_230_milkjug_a01_122_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9231c05e5c88b59bbc5bcf98c36d907daf6b93f0da0d1298abbe22536abd995f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "85cae813601cb771c519391e73a4b2bb3319359e975ee6c877fc63613a7c0eea"
+   }
+  ],
+  "pnp_230_milkjug_a01_123_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fd9c271ba7f58e8de20c164d77a92a4e7c5da1a8105671b39034c203ca4a0337",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f0b7c00be8f6fff860d4353a27e86e30b7b3bbcb7c9e21018acf5032a9322db5"
+   }
+  ],
+  "pnp_230_milkjug_a01_124_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "764964651f9e76b7731e7df4d5c6ed1ab5ac2c481ca098b1a84fc945c78c5aba",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4f7f2b17a681cf05ca7980f7d4f9f1015e17e9c599b3e415d4032953cda3172b"
+   }
+  ],
+  "pnp_230_milkjug_a01_125_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "73109818732d772a28784400c5cbf12c1afda9ac1ca7b1337f730bc716479072",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "954b26f7bb264d5346bd14f9a7acb709c131ed806fe6ac3288b87d2d97a73835"
+   }
+  ],
+  "pnp_230_milkjug_a01_126_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3a78904b89523a94f3185185655d0ed58bc19ffacda173632f4fbe34b9ee84ab",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "73dd557acf0d8f22964cb2e6059ea26c7f9fd7326112975424143ecf9bc5f3b6"
+   }
+  ],
+  "pnp_230_milkjug_a01_127_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "539cce7f85afbb2506e279cc9c1c9060aa3e8590d06a9087293a972303e192d2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "100c4d6925a1c827cd73582b86f27a7b944ebe3c07e40a06cf2b1c9eaf8b497d"
+   }
+  ],
+  "pnp_230_milkjug_a01_128_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "78a136ab3730d0368775971ebd27616e623eabe40fddb735d493ab3dd36faefa",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d5667ee2bb7062598a93ae409fc88f2262c85627173a793dc7a5382e3848cf46"
+   }
+  ],
+  "pnp_230_milkjug_a01_129_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "52e83c7369edbd782a4d1380ad66563eb3d3e64bbe7880a965d8f5ad8621f62f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "aeb954570d8b4798b0ccc0b0e4982b5a14cf9ea672557e5d4421e851b8fba918"
+   }
+  ],
+  "pnp_230_milkjug_a01_130_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d233b10a8b320a598e0e38579a9890bf48a08d595043ed0fcf8771d577b2d64e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "17c7bb82f9ea2d7cfc4978c30546a3fe6b5809dc17146d6fc93f66df4ddab4bf"
+   }
+  ],
+  "pnp_230_milkjug_a01_131_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2dc5ec0c622967a33c84231944afeda8609d2b9afcb45e6a7c9db50e0df889e4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1b21d058bb04aed5786e1ab033cff442e4e2a849006dc247d77aa34c18190f70"
+   }
+  ],
+  "pnp_230_milkjug_a01_132_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3d20b54b671f1fed66d327f39a6bda4203096b3caa89ba41dd1a45dfc97a73a0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "167a9fa92a2527d64c54b5b121b44f1ab9ad8d806dae95ff934e09fb4253de98"
+   }
+  ],
+  "pnp_230_milkjug_a01_133_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2c89cfb072d8c0e586b0e04daf176f4d8af85273bd62d587bdb4232cd803e19f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "744e80660993c98cfee7bf9b4b374e8ddfba592d36723b795b623b3bacbd3335"
+   }
+  ],
+  "pnp_230_milkjug_a01_134_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c34b3b2d32fb76681f6a98f28007e1fb5ec94490c57081d8a02fdb2e6b58c510",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bc940150c45b5f22c8d951ca0efb0439eda6b9bf9426a0d98abd9f890bde48d5"
+   }
+  ],
+  "pnp_230_milkjug_a01_135_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fd9a0c60365c4a195cf13d11f77cbebc562107f960912c639982dd18620470c3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fdf575b654431b0a8850ec95792e41ae5db6de5b758632d94415994329181915"
+   }
+  ],
+  "pnp_230_milkjug_a01_136_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d448196b002d0e08ccfded4e0d4c9af258393b3cf18df4320c1ba304c0a25a05",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "dd5d250f5be0cf2fc6ddc958535cb050118d3c59ff263a4843eac0b3c9c045c1"
+   }
+  ],
+  "pnp_230_milkjug_a01_137_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b48d648fff79bf34487cb0392161ab5940fc3ac9838df973b5cba9f6b73c25f4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7833d8ae0902f4995f60d16dc4f52a81f946d7685617537254e020d776c6b126"
+   }
+  ],
+  "pnp_230_milkjug_a01_138_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "be085ecdca5e9daa023da11c94291a44346454b1eb69345393d6a73f21f0c5f2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b5c4e89ec706ea3883a7fca44c2d74531d9470a478461e78be22adf86806fc7b"
+   }
+  ],
+  "pnp_230_milkjug_a01_139_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f43572f527913710266d028f8552d65182f245e60446977fd43c76290b4ac9d2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f25e2a028b9cef065168d0c660a0cfff46a052793c5f7d97360c28e78999b961"
+   }
+  ],
+  "pnp_230_milkjug_a01_140_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1bebd333e51b408aa0c4bcf88f7f57990794a81c418214e1320612259391ed83",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "933aebad0c3befe06b7c988677512be38b7081be427f54efa10dcfb3830de942"
+   }
+  ],
+  "pnp_230_milkjug_a01_141_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "aeea84cd25b00f357d6e106f589eed4a22d616bef9e66fba948084ec9ad55e9b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e2b8ea39ce51dca9f3c4add0006a8a7e7ad245e9201c2952525ee03cdb7b1707"
+   }
+  ],
+  "pnp_230_milkjug_a01_142_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "229e9dd3fb2d1497524b620cb2d558754853b2c3f6c223b0287946663ff40401",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e7756aa3f35147d155cd5dead02e9eabd9e81c26e421bac6995e7f99de2b0a64"
+   }
+  ],
+  "pnp_230_milkjug_a01_143_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e7faa70ff89262bae724a5b6eadfc4781db41ed1446215c9f19f3d174de1669b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9ca12842655f2270d312cfbaf3ffd00a3841e37725a4cb7de41d1dfb61a3704f"
+   }
+  ],
+  "pnp_230_milkjug_a01_144_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4a8b1a4a6af52668387ccbd8ad81d1b1256b3a2acce9ccff5159904d70d98c73",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0d0828c0795ddd6b64cb1f67d32292d77756375cc7d152aa5d346f39b1e4f165"
+   }
+  ],
+  "pnp_230_milkjug_a01_145_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c80bb78fe913163ce6d9f628dd5cb3f71b2f576d4af5dd43d51f279a26f5275a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bcc6de817c6f0740bdbfa430026bc6ec5d3cd3765d769f04ae69bed4c4491315"
+   }
+  ],
+  "pnp_230_milkjug_a01_146_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "57d5d1967fedd4d0c8034d76631387bc8273972470d0f88c7c282a1754d7fd46",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a2ba30a4c4b38b95b83f717550c5e41df9e48879bbc8a81fbab513998f00688b"
+   }
+  ],
+  "pnp_230_milkjug_a01_147_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ca55045bd7b129e0946e10a649fe12e8549832111ec0a78c0a0b7bffe3f22ceb",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "eb00932be18e0fc468dbd56012fb2856318cf0c09cbb0078ad1fd12b7fb580eb"
+   }
+  ],
+  "pnp_230_milkjug_a01_148_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "15cd53fa45724aa55b009ad7047a24ed953ea0cb407ccf43fba851e336d0b06d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e738750898e6f90b447e93754287a5e4283ffb728f44196d9d7a874d68782687"
+   }
+  ],
+  "pnp_230_milkjug_a01_149_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7c0c33f7687b9134af9cf5fcc33b4c4894d228ee553d1be37a10864734d3c858",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "238498ffd4cff421a8105c5f4506ca4445f32407267275eff9451cc043fec01a"
+   }
+  ],
+  "pnp_230_milkjug_a01_150_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "af6c81fdf3bfe836da621445bd1e94fecc08556cf0047510492fc7317ad34dc5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5012dec0da5515ce06b7b6351eb76a66adab414b79c6298b9e59bc7079181531"
+   }
+  ],
+  "pnp_230_milkjug_a01_151_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "182d595cb489bd23b089a0d9b0bb8ddb602e32f29d6b4945a62c54f7a55911e0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e05ea996ac90c140f5dbe786f41a80fd6db7f40b318e075efbd07c0d088c5eba"
+   }
+  ],
+  "pnp_230_milkjug_a01_152_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3de61292fab201a137176a056fd15e256e67302fce862f00f01973105ce7bdd6",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "cec51f985fe9e5fe414a842a4e580a6563ecc6c2f0cabd9101719d8224d7bbbf"
+   }
+  ],
+  "pnp_230_milkjug_a01_153_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "52934a30f489782b7af86718cd1222aecfd68ff64ad329f69bd84213a1f8fdd0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "beed6cffa2e890ab87239cac25d3b8aec729aaaa317589304303376fedb54f3e"
+   }
+  ],
+  "pnp_230_milkjug_a01_154_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "84892cf8471f193c601b380e5e496cf12d61396b8acdff6ef62baa3e2fe53b30",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "98cfc0689792935b3dce67c10ef657d0fd9d49f93b7e331d1df12bbf5615b3bc"
+   }
+  ],
+  "pnp_230_milkjug_a01_155_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "798ca8f017d983d8e0d2d8d097d452e406d6c0a6921e77ae23a0426a05520198",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a6963c299cf87fbff350477f1abfb76f4682472c7fb6e27668bd29f9e1555099"
+   }
+  ],
+  "pnp_230_milkjug_a01_156_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2ab11e145b7282053978f664b52541bd51cd8fbc65593f707df24d71789daa41",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a1a95e47f0a04d03ca256710cd12a7bb80e0b55464abb888b20f86c78e285711"
+   }
+  ],
+  "pnp_230_milkjug_a01_157_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d83dfa61707d0290921e7ed9e298fadffe7d40ec425d921a7080cc4cd1c586f9",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bc03b2d4f5473a9cc191ca8ab97545b088f81e903c32dead6de20d51e526b26d"
+   }
+  ],
+  "pnp_231_milkjug_a02_100_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "73db9af817cbc6e10e83badaeedd163716add2273704a07f62e88bd71553153f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "928004aabf97d4168e00820504a66ff1dab6029a322f6e716b93d071ccf62e49"
+   }
+  ],
+  "pnp_231_milkjug_a02_101_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "0699b3b9ce2fb4ec08d74ffb8badf7ed3155b42bc5d0acfbca09a47d464f3bae",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1c1b2dd13ee87a467bd0e1edfc35c1b3d3440e2f561444ef1cd896300fc1dfe9"
+   }
+  ],
+  "pnp_231_milkjug_a02_102_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ba9ac37f7aaed45d316e93b89628e5f1009b864a4389148e27871e89f56a9455",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2ae29fd57ea31aca61526ef2f232f53ea778f74b1f57c784a8a1d5b84912350d"
+   }
+  ],
+  "pnp_231_milkjug_a02_103_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "69b4590a8559ddd4af73fac42c1015ce35fce988e980bd3f9819b78f7ac0678f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7a1f66c1819972fee8da4630a89033532177d6bbec45898e9010cf23ca4d4a00"
+   }
+  ],
+  "pnp_231_milkjug_a02_104_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "af7824b128f3f6a5a21bb86687e89bc992f9164356d747826de7727095e09df0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bf1a81f89df1b9d61ab350241fed37f3f4a13fc01e0ce4735cd729c3d029d8a4"
+   }
+  ],
+  "pnp_231_milkjug_a02_105_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "57b17aed90b2611def2b750ce2de703c0cb8af5cf3e5bd6816650df0a100c5e6",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0a0e6177eed1db64dd967272f0d57214bcf673af5655ae0c83fe74c3c2de4a2e"
+   }
+  ],
+  "pnp_231_milkjug_a02_106_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3761c0321b40bbc3ed21e484ee2c0818de7d9dec36bcc4e397056c1f810e5c47",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a51e76c184358c6a11e431cb096a7bf3965a1b8b668b36e386088b7fac33d836"
+   }
+  ],
+  "pnp_231_milkjug_a02_107_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5ddce106c5b3c7b2258a20210b9da514fc885664e4a0eefbcf19a099fdebea00",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "127ef6c72e7f3d5b91b8bed20987a5cb2e177d4d84a72e39491108db6a6c3393"
+   }
+  ],
+  "pnp_231_milkjug_a02_108_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "da0659423f7ed71275e895a8bf0067b9cbfdd158e8d57d92d71866f0037c7254",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "3049e7ea84fb61cd326bfdbcb322703dba4723b8451e87524974c98a7f100dfd"
+   }
+  ],
+  "pnp_231_milkjug_a02_109_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "82408f675dfe21bad3a2a8ceaef6211183bb1cd2311b3884d7f6018ac0dc2309",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6e81975541384040648e25139052fe2517d3608f0b5c144d0b84f864e3328f8d"
+   }
+  ],
+  "pnp_231_milkjug_a02_110_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "95c1c2a53384bdfd67d88eee5f7961f36876e38d7700527fd7f39bc6d52a85b5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "dd51ebbc4b8dbce7801b86083587fa5805c23fc434607308c1a22e582c72502b"
+   }
+  ],
+  "pnp_231_milkjug_a02_111_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7acba271bd70caefcfc2cfca02e6301865119f75b50f0dd2db612cf76ff03aa5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0efc09b6bdcf95da7e67bd8cf39617f9c867cb2b01272977d4c4e8185aab443d"
+   }
+  ],
+  "pnp_231_milkjug_a02_112_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "791c8d23be9e1cd3e2dc68976bb8aa17e3c6cab92c28f8ce67ab3abc76c630eb",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ff8ab39438129fea386e9ff6de3bfb33cd3c38fb80c299a7611e163be5357c34"
+   }
+  ],
+  "pnp_231_milkjug_a02_113_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e5926c5a52e55a75bd4406746a8209ee0f86fa27e37b3485650ce63722718674",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6c6a3f9af43766125d939911ac6fd0e68852f9ff01b613e23ca4533b86dbedea"
+   }
+  ],
+  "pnp_231_milkjug_a02_114_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5fc9618731545aa702327f08a349b857cad7ba8b7623581460290a585a9bbd7f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "dd1afee477105da48894b7e131112c0d3a5509f3d3b009f5e5e58ab7dfdcc395"
+   }
+  ],
+  "pnp_231_milkjug_a02_115_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "35bc7c4d5ed2e84a12a4164c74c2cda67ae87f97e7a0ca2827c18bbdc2805442",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e1b956d0a1f71c822201ac84c10efbf61ee891bf34dba3c1c011c0c9e524da85"
+   }
+  ],
+  "pnp_231_milkjug_a02_116_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "07c8140e01ce0f88143ba5cadd169b4422a74c880898f956419e2b763748f755",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ec953e759f4a72cbed4373f622b046e2cc1455414b73243afbe6fef9aa74c9ee"
+   }
+  ],
+  "pnp_231_milkjug_a02_117_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "571f5a3a9ea6c170abbfb7daff0218c9f9052fdc99771baa6c518a9caa81198e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8dae926bef0fcbf60656570baa726ee641c0ec5a7e160f7c072f16aced3ae8d7"
+   }
+  ],
+  "pnp_231_milkjug_a02_118_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b7db6350b07724f0cc7fbc7b4fd1ff2531ee321e91c7686fab9d4bf54cb380c7",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "264debfdc83c90392225fcf73b6f6f54f170046815746d07e43b1b894f9284b2"
+   }
+  ],
+  "pnp_231_milkjug_a02_119_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f2d6356fd99399b046db0c994e9b19d085763b3e80586e0848089672567848b8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "de2de8b023621037f96dc3de8e4e9476327fb050256839f456de4c724892895a"
+   }
+  ],
+  "pnp_231_milkjug_a02_120_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "56c79e5f6da5f582a4f4a528e093a7661b12ebaea67cc0257c4a23b976c5df52",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e562ababc8edfb765c2f992e37943b044cd5d36e6a422d264e2173d4829ebc61"
+   }
+  ],
+  "pnp_231_milkjug_a02_121_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "6a04160d785a03aa513deaf70ac7453e8e864b39014197008e6ccd878cb922ea",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "db76053f4b532ae6249b62b86c40669ff0389fd6bcafbb49de46dd02f3f039bc"
+   }
+  ],
+  "pnp_231_milkjug_a02_122_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e6e941f88f3d36b421d361506d456a7d636df155ba61adf206e22aa3e059a599",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8284a5e4d3900602df12ef1b88e1b780edf447310acbe21bbabd44ba51b2fc9b"
+   }
+  ],
+  "pnp_231_milkjug_a02_123_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3eb98bc669887a92172823461bf502737254924f4e931257c8109eb6de77bf51",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5ae5b5dc808916e6a4589dea6718fa70ba36635ec4fab097e97bdd40d6265448"
+   }
+  ],
+  "pnp_231_milkjug_a02_124_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "69c52cff939e5422c5d74a622b79a017bb3f4d1a77a3db9e192e23ae530b30e0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6be076684b01c733077d98116b9f6f9c8dccb717a665ab03c6899a965805b0f9"
+   }
+  ],
+  "pnp_231_milkjug_a02_125_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "be6ae0a5afa183be8f3e80c00bd4cce512261344c0809109f072e7e20cf69b1e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "637165bdcf9a67d12fb27d59f2a7669f198036308b90ce416170431b405cb362"
+   }
+  ],
+  "pnp_231_milkjug_a02_126_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b2d7ba9f797e31fa93e6c72853cda347bc4938d46af9f81021b2008672d62f5b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ca549cc674505ee0b1e176767cdfbbe08c82ba42bb3b75626d896d95e5155f04"
+   }
+  ],
+  "pnp_231_milkjug_a02_127_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8635fc08a120a08dabbe3a1e8e7659819c750b99e15cfeaa9ef6193c1321e3da",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "58d782c233f902f1b6e78aff3701f085dca72944637fb23f3376b57dd510c49c"
+   }
+  ],
+  "pnp_231_milkjug_a02_128_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c2089a4cca252ef3c6458ac5d86979c2529e28ff47812272090afcff07be1bf4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ffb1c34ba4823ca55da38fcec4e1b8b0c172babb38982bd91df258715ba6d4c4"
+   }
+  ],
+  "pnp_231_milkjug_a02_129_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "028b9d2f621b56a501762b887738aab1ed6ee20a9c865b9e8ee8f75b1f770489",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "617659527012044b85607bc502a3058ffc5a29bea1a6f20bd6beb5e724dff659"
+   }
+  ],
+  "pnp_231_milkjug_a02_130_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e18c0a3b8834b640e6b94fa5772c216dedb7e905ba1ed4f2cfefcaa3458c7e85",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9763306b7af4c745c11d3b1eccd627073c6a53575842600f24942b9cdc403a35"
+   }
+  ],
+  "pnp_231_milkjug_a02_131_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d4a0c2b4ad3aa25a76378010297f2e7e22719898a31652c2748324289e3482d1",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1d40035b74cf492f1b70ae53bf1c505a3a2d99fceca7e3e964f0d1fa24a11a43"
+   }
+  ],
+  "pnp_231_milkjug_a02_132_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5bc55d37e4c04aef2562db463145da8e474ed955745986f3f730662e73e55875",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0a2197019b49b31998bbc8530e49447e9ba08e7b106533330c6e0e8252599faf"
+   }
+  ],
+  "pnp_231_milkjug_a02_133_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "33fb4c34bd3d69439f484e5c9df25195e6b8dafa44cd1de8354a0be42ec2036e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fc3690e9b7d0e89e79295c01631eb7a88ac3ed72b8ba554a99d3a91384e1628f"
+   }
+  ],
+  "pnp_231_milkjug_a02_134_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c2ae2e2ad68fecc9d49f429f3b8abe642f22ecaf810298ccbe15cf50fd78b867",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "11500c8b6a140b50c5ab54f96404f0f663634daa0b992b1c1178bc80f3aaec34"
+   }
+  ],
+  "pnp_231_milkjug_a02_135_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1be9ad5ecd765cd35b5835750f1854b7756c35023bab83e0609973bde2eeb1e7",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bdd673db5caaede772eeceb79ba30add6ade2e4d944edd3a0286a95bdd3935c9"
+   }
+  ],
+  "pnp_231_milkjug_a02_136_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d4f9c4d66cf44f5a8e98b219c73f18b36a18550d5c0fb6af54a11195db738fce",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "be6d2e6f5768e124556e2c49290001eb5be08ceea2907570974ab4787589aba0"
+   }
+  ],
+  "pnp_231_milkjug_a02_137_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e22810ad92926d729ef7a5f459af958c02a3d5c1f252731564dec017f3f3d3ee",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "de243bb21d9ed3bfc94e4227bca25c66b3b882c2349c9a82dd07ebfa96b5b0d3"
+   }
+  ],
+  "pnp_231_milkjug_a02_138_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "02ea7400721b9b329e876043d3b78b4bf186f3b9a88945078134f40cade19404",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fa708d8137fc5ed8692ec44cb44a6c7b02d91267944541899c739bc4cfa28ed0"
+   }
+  ],
+  "pnp_231_milkjug_a02_139_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1025215e437dad8e807ec5ebd82be917b7b160518cd74d097d68fb88eb821d90",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "472274f21a3fc51f6aa5895cf4836fa0c8f08d00a19f66bea407fd5a2f38f623"
+   }
+  ],
+  "pnp_231_milkjug_a02_140_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "342b4f28a9731556c53b2f2cfd3eb9ed96cc4130cf4bdd2db900a6b204d23407",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8643b3f708ff754419d032850f74b1c87ff2035caa2b227eee28791758a06934"
+   }
+  ],
+  "pnp_231_milkjug_a02_141_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1a155de4ac59a4dad5db45dc5b0d922727c65cca46714b40cfa39ba14f3b50df",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1a6b9197903781b9632f724b92457451b08e6dd79cbde3a5059f4a9f0f638e40"
+   }
+  ],
+  "pnp_231_milkjug_a02_142_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f7c4ae6eff48ce1b48a463d14dfe5c14116ad8bb218313bb59770655db214f7e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ff48be756fcce32df2e0cc8d2946f460ea47c2c32d21a9a07b8240bfa8caa7b9"
+   }
+  ],
+  "pnp_231_milkjug_a02_143_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c43b2f61a13d838703937e7b86abacd5f768708a7ea09f4f4579e36cfcf6a2de",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5615ab4ce35d857d39317751667ceb97650a754879874d5105fb0a4e9aa44529"
+   }
+  ],
+  "pnp_231_milkjug_a02_144_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "0e4c453d9261bc26b1e25b00c96d53fb7a7572bfc2c1a560f6fbe6a8dc2b1761",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "435080fa72e8b2b5213e25d6fbd0d2c24b973011038dd9d7fe757f1f910e371c"
+   }
+  ],
+  "pnp_231_milkjug_a02_145_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e19daa7d01cb740369cf857ed3b6599fc94a3bd71657682524bb53d9fd8f3cf2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "059d013f0e380c05698142ab19b96a24c1414a7d9e048c1ed283b07f87b62b05"
+   }
+  ],
+  "pnp_231_milkjug_a02_146_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1b4a39f81ad2f305e7d7ffc8d913da1b12386aaaed4569f7ae598f3678416015",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "59e33c516d5cbefaad5c3e538881713c526e505d45e0b41510491a06707bf46a"
+   }
+  ],
+  "pnp_231_milkjug_a02_147_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a4c3cb9de6aad7e0f17a0c9b440698c36aa1da0f3f550007ce8516998bcee953",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a373d70a99cfbc5e56b4d42d4e1a5259006ad0a593aef00be75bc6f19aaa37ac"
+   }
+  ],
+  "pnp_231_milkjug_a02_148_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "80557608584ea9a1571a4bf559df169b0b43858e4cd076c0a65338af5139e6bf",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "21d3580219fe05a75a9a3fe8d917e2952f1789d42ba563de78c1526b20a1f0d2"
+   }
+  ],
+  "pnp_231_milkjug_a02_149_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4b9162a407c5b6f40789bc743d47906ded9fff2f91289792a89042f14e025046",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "27f81fdd8634b451a82d720538334bc89c1984c87583a02bdd62df6c18b105f9"
+   }
+  ],
+  "pnp_231_milkjug_a02_150_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1f8f674c76f56d82cd38a49469e2d7142bd55c141c1497de769a128e6f255785",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "735ff7875334c1e835f7e50fb4eb27fae64e683c33004cd00f04b91b77c4036b"
+   }
+  ],
+  "pnp_231_milkjug_a02_151_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "031d53ad6b8118281a934ab0ec531c89d6eb10f660eba16cb11514e5e785bb1b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "de522c3b7fdfef0058a42cd97826fdc240983c15d45586c6ca48afa5c738bf88"
+   }
+  ],
+  "pnp_231_milkjug_a02_152_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b6703ed6385369fbd1d8fdc19b89cf5f49440b623d2e589c0159dd6308a196d3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8ba08708c0d6b2f30a1db48dcb08fd43fd246f7262f9d72d552233098acbfa5f"
+   }
+  ],
+  "pnp_231_milkjug_a02_153_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9fe6d42b2ae1c14bf011337f824f1defe4cab74a89faa0024363414a1da0b87e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7ffb8167b3607d2dc5040156149fd54092b2065bc4df04fa04012afd6fd26ece"
+   }
+  ],
+  "pnp_231_milkjug_a02_154_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c9c256cdee2c29153d27cc602ec4dfaa1287072aa064f92a83bdde06df922080",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "cc1eaa00900e7b44b2451c7fc0a27842596d4840542f041c67d3fad8e2fe546b"
+   }
+  ],
+  "pnp_231_milkjug_a02_155_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "82f71e70559cabaa42a54eeaa08f701848c58e99d0c88456892ddd31078f7b0b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "94f810b93516fd02660f75dca0e23e010fa19bc1f3a41bc167b1afaf63cf9319"
+   }
+  ],
+  "pnp_231_milkjug_a02_156_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a16e20fc0c31142026c1795a70d24d311e502201e08432f2f7fa0a7ed35f90a3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "553ea0f2ea1bff8233d8ba857f042e8ad728db7195bab955928881577e935809"
+   }
+  ],
+  "pnp_231_milkjug_a02_157_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3324c6390fa3763d2a54ba87e9f51b529735f96fd99caa250428beaf157a6242",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f72582609ec8bad30fc3d00b9c212243e0598f62b81e84a715bae7b35eee8db8"
+   }
+  ],
+  "pnp_231_milkjug_a02_158_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3c68c8b08f1522eca4c08e88bfda016bacc6d2f85873145787e2e4c52109105c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2d218280f4fac020f62dad8bcbae2f608d2645fc7e66d2f6573a100a5b80772b"
+   }
+  ],
+  "pnp_231_milkjug_a02_159_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5223390e3850f6912886993f5f701fea74239f773febf5dca976c51ea02d697f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9200b4f42a5a53d6265385079f30e20f1b393d51fa62e78e685bddfa9952e855"
+   }
+  ],
+  "pnp_232_milkjug_a03_100_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "af8d12b777780731e84e9cdba8004659549afb6bc6b7d92fe93915f5f3778887",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2d9f0b4ab3575c12a9dcfa9541811dbe25379d4efc471b1942705bbc05884e3a"
+   }
+  ],
+  "pnp_232_milkjug_a03_101_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1d48bacb1aaa4bda8e1dbe484f1c58a99654635a0532ffe848972cc105b093ad",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ee6bdfb4cb781961ee339e87e2aa1499ad5841b85f2e1fdd04ab56fa1908df95"
+   }
+  ],
+  "pnp_232_milkjug_a03_102_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3a212bd9fd2df250625e54b50b939a06fbb43e0d7015f1040639bdf09d3ae23c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "cb3d50927de04a57e7efedfcbc0cc19a35078603ab8449b5ba2f19c220b5d25f"
+   }
+  ],
+  "pnp_232_milkjug_a03_103_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "95570dda316c1748743571cf50333bcd6cc496bd31e7003998a132c508dc04e8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d592a1097273c92c699f1724dc8b35de18c35e4ae21718253c302684e448364a"
+   }
+  ],
+  "pnp_232_milkjug_a03_104_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "173a120b272a5437f5c9b68383065dc22241629677b689d7aa0d8f11cd3f3f14",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1aa0d877cf2782bbe807c469b224f1b4d7c2d96200d62aa1378ba01aa77df5e7"
+   }
+  ],
+  "pnp_232_milkjug_a03_105_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ed0dced9afa9bc209f82be205def4dae0d324d049d2ae5d08c7b622a39f62104",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bbe4bfd8974974c9ed76b1e8758290b7910ca024ee97f34adebcfe9e60811af6"
+   }
+  ],
+  "pnp_232_milkjug_a03_106_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "837e2a11803daec87a654749126924f5bd8391a87089eee972cb9981f321fba0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "59eec7842e748ee8e7a58ad44556365b8ebbcf24a847cd40c798cd1f1577d74b"
+   }
+  ],
+  "pnp_232_milkjug_a03_107_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "0886b1424f6a5cec35bab718bd5e8223c2d9096ee0613372eac0e5e609afa752",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fc41527ae773624eca7da7067677ef342b18181a0a4accd66281d9f441dc1490"
+   }
+  ],
+  "pnp_232_milkjug_a03_108_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5072f350bb63f2df825bf653bac77bad9e928134dba11521bcc29e4d2b465717",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b8e5a2a2dae6606ac6dfdb36b8d79aa5289fe14b4fae4a895145632a2ae8dc0e"
+   }
+  ],
+  "pnp_232_milkjug_a03_109_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "46f98d7db62b14c91cf4e3423f503b763fa5362d88d06a51d69851a3004f53d8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7b2e20d8029e9324f5d77602fe8879c8fc71e9897308776066ccf952712e1631"
+   }
+  ],
+  "pnp_232_milkjug_a03_110_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a57d2aea142c55e51c5f5455b14c1a8e3687ccba1a6e2a98d48821b178bb4422",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e57bd3a43abf618265ae947c73fbd138ae0f9a3277bd648363e18370c0d5cad6"
+   }
+  ],
+  "pnp_232_milkjug_a03_111_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "016fac47986e76492b4ff421fb1c428e1d04ac4cc482d73981a2870a01ff3065",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a240e8c939a6ac483e9039beebb6d56727514680181d0f61d864aa5ac7ddc04c"
+   }
+  ],
+  "pnp_232_milkjug_a03_112_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "bd94eedf65ac31f9ced6ea6c7bf67f74e89bbba408f3379a6b30d73292fb2885",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b3befa836f934620938c7bab57f5584b03f9945b1ca8ee7308e45860b7866226"
+   }
+  ],
+  "pnp_232_milkjug_a03_113_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "82cd9cf251647bae7bcaad3fc35c8416c9571e60b137cbc332ae5490d7fca71a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8e9602b6895aa5da44b0c58e96e76d96676a574d005ff3b4407ad5794ef95390"
+   }
+  ],
+  "pnp_232_milkjug_a03_114_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "15b8c0978bde69b4289db9b591d49d978cb48fc8dc72b1a2b87f271fc2b2ff84",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5bf55c3a6d6e4aa9ace4e73643dadf2072ed6c0e1aaac65704d82203c8547fed"
+   }
+  ],
+  "pnp_232_milkjug_a03_115_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d8354817c004b6eba11a16728db88a32b35079234d373d661f453c26310f3c18",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7e9576ae0f3187e7a1e3a89dadbb9363a3489a446028c12ec9081ba735ac2416"
+   }
+  ],
+  "pnp_232_milkjug_a03_116_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "69d2a9276c81019a467ed0d0fe845547163ba0526e9455db215204553017c44d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "81b8df60ebd4dae6ed02ef1c47bff6b7dfe5bd9cb678a06917ca07bec1743e7e"
+   }
+  ],
+  "pnp_232_milkjug_a03_117_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ae60e26dd2fe6bcf04eae6e69f0083e8ee0570cb93e4ce3660410f640196dc03",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "09029ad1f69e5a56703eddf950790c402625d61241898d778e03757078966b4e"
+   }
+  ],
+  "pnp_232_milkjug_a03_118_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "72ebed6463556785fc988ead2e72c4f19793a85ba16f9cb4d233e75aa544da70",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "94c6d7832f91b829172b2603164f1d66cef8416dd5c6a1e8075be1a1f0e331e2"
+   }
+  ],
+  "pnp_232_milkjug_a03_119_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b31fd98c2bfe1ff185e2b3e8ccd1553ed1cef5901ff852d7a98739097d3f058a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9ce3fdf7cd589126977879c5054ab0479baa84259537255f25cf4c63c962a937"
+   }
+  ],
+  "pnp_232_milkjug_a03_120_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "92490984c6aa4a006669d76c4c00dcd74c0b1949f520ecc02cb10ae0cb154edd",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5c3512e265f9d089f4835b9396debd8fa4e42cdf515db7c476e2b4dcc9673667"
+   }
+  ],
+  "pnp_232_milkjug_a03_121_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "891cc5dd8ee2d77aa806cc50feb5c983d7bbcac27466b78ae3e54e24a404d0d0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4e56bc4879c0a918f0f56a51740e62b01b9bd9e44ff4023d3c275f1042b59cca"
+   }
+  ],
+  "pnp_232_milkjug_a03_122_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "62c6ed74189e765d20ecc468ef4ae1022bc2001636749242265aa4f5b20a1c12",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0b74ab00b0e2109de06d24ca9082df2e34fccb411ef382be965767ebe37fa996"
+   }
+  ],
+  "pnp_232_milkjug_a03_123_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3ddf611871dddba4fcdf4f59511843fec6710cbf0eaaa0a5b222a4d4a5a36890",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "889eaacf6abf20b5305bb376e07949bf2fb6c619d847663615b9764b3924de6b"
+   }
+  ],
+  "pnp_232_milkjug_a03_124_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "296791bbdfa0b282f9bba113f194e8646ea63fe47ffbe28381e3263b51a70787",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "442706b947582ed6c0be784bab96417a1b8ddd1cd70571893c74f2acbce3a592"
+   }
+  ],
+  "pnp_232_milkjug_a03_125_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5ae5eddb556f3993c4ae0a2d3c6929833f9f4dac64119f9951e5c3bcef61d892",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4999c37a2572c711201d98795029da2be17faa687b2bf0e3f502a7a0704828d5"
+   }
+  ],
+  "pnp_232_milkjug_a03_126_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e434e1b9c4d96f55eae4752a74149bb88f6b5271c98bce5b3aaf26d1152993e4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2dcb5022556df8062dae43d43750c486fc623ce3154b1ef3b00a6a1074f0fd4b"
+   }
+  ],
+  "pnp_232_milkjug_a03_127_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "0a1275fb62d90b98a91465b27ed78cd7b1c802ebd2f37957c03b765f4ac6a259",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e9e5fe224c0109f381ef77c1bb20fa7867a546a3b695b2a74c1d822c04e53155"
+   }
+  ],
+  "pnp_232_milkjug_a03_128_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f38c32fc8c1e7c41ce86f31e99dd9458e41901cea8faeac2c4a86565ea4cb9c5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2552f4adcb76ba1497399f706c264c8d183fe55e1e62c2ece326c87df58fc92a"
+   }
+  ],
+  "pnp_232_milkjug_a03_129_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d0a969e42f819e077a243f24fc728e2d25e0d6d46d05af13b1768111595fb6de",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "750d8dd278ae96a02097de021cdde688fc6a7235ecced3ffe98cd428f9faad70"
+   }
+  ],
+  "pnp_232_milkjug_a03_130_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b4344fb1bcdedb92d10b7c499e3e1ae1b1398d236be5a000e87d573886b8bcba",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a78f240ca5c19f70c96bd537b44487d0cfd8f7f56ac7eb22af25275a63f46508"
+   }
+  ],
+  "pnp_232_milkjug_a03_131_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "44a0949bea56dc2293bd24d14d0c307c5e90ba284a1c76bf8ce91e13a635bab3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "aa0776bd09c8650413c81729f44b14cf7f27bf72a0da4a711819615c734d587c"
+   }
+  ],
+  "pnp_232_milkjug_a03_132_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9f1e5d6446f42a7e4e4dd6b355d6599e4d1091d1a57c61cdafbe416bf28b195b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1cfe4da2ac156354c0d0f73b8ab79aa5ff624a64feb430887f9585e55f1d96e3"
+   }
+  ],
+  "pnp_232_milkjug_a03_133_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d6133f687d67b92a5c7ed20b95a717cd5b8586589266f3b1eeefbd80b2c43d4f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "68ed6d2c745757eb329cb4f87cf86a60b5eba46a90ad2e1841507340dd19f4b1"
+   }
+  ],
+  "pnp_232_milkjug_a03_134_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "57649f3f0941d62acc10fde57d1cf054e92cc00e7d92f743eac1189698d26f3f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5a8d636eda091d369c0b606f4af6517c39a0c4e930d815f27bf15aa9b03a9c40"
+   }
+  ],
+  "pnp_232_milkjug_a03_135_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7a8466fa9bd53c62f4b2245e52d603d3c50dc7ecc35ab33dd9339c542b3de60a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "126e849277e375ad809d9126f7db136826ff61584659793ce103e74e6e356431"
+   }
+  ],
+  "pnp_232_milkjug_a03_136_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "984c101c81939270744348fb4d1b90932dd85a2ff1e5f71fb1f014a8da30a47b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7fcc582db7b777e86f0cb71d22eea09d52b2b9cd3596d7c9b242ca556e466ce3"
+   }
+  ],
+  "pnp_232_milkjug_a03_137_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "af06120bf648ead4ce8748a35bb1fae8f6bc5dd552958f72f4b8e56ef786e648",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "802045ca76ea716465196b70b975d07c00fdde27377581921f93d58ea11f3925"
+   }
+  ],
+  "pnp_232_milkjug_a03_138_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c68b591a1c623f07ce0f4a74ab7b05009f8e9c805de4b40b08bd021bd0b0131e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e8fdc2dbb68a59cb194794ba7f6839961e1f11005e6c9932c92578f2b2bff430"
+   }
+  ],
+  "pnp_232_milkjug_a03_139_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "dd186ed7c9ead76e74f3ea3a37100bef6be3ff1f24e82ca1264cb4b61ffbf059",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9270704df6093f38a12b64a10060567fe91e8584df5f59701cd9d9d77b9d15b2"
+   }
+  ],
+  "pnp_232_milkjug_a03_140_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "23cd608bbde6ce6244e531295fb85f163cd0df87b8e1a9f3bfc35a0d61009fb8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d496f91bdb63a62787e8da073bbae87beed3618be2a81de9d51962ddb0c21c00"
+   }
+  ],
+  "pnp_232_milkjug_a03_141_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d83167b21b172ae08268cde149687240092e0107e5ed21776d98c0db4b8357cf",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b440f83ef7b28a5dd70d41d3b380e7e60b3561b5fe99f054f50aac3ed3ea2b9b"
+   }
+  ],
+  "pnp_232_milkjug_a03_142_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9d87dc00f13eb24bfed0f85904e734f1f3744fb232ff03db39f7a4d2e736e2c1",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d2ae6655530da1aa595a2a006c5fd8d281fee4d83547233e0af73cd0ce01f488"
+   }
+  ],
+  "pnp_232_milkjug_a03_143_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c320418284f6c6722f14c6adce8299ac1a6bd8573b3a8176c8bdcfe73fdd9452",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1f52a800766086f48f2bdae5c5d5ea399c638955abf17b7636c64695a89cdab0"
+   }
+  ],
+  "pnp_232_milkjug_a03_144_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "6fe709e75612c7714945a33f3fd42c0043150936b7764ff9c08f76e0231ae787",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d770435faaaba677af21c4f9d9d355f4335da77c12a97bef82706c3897cd7878"
+   }
+  ],
+  "pnp_232_milkjug_a03_145_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "cee623f8ad0a555485ea6bed04217af5d4cd34039a44abec1a8f81a768c2ccb3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0eb16b7f1286e0dbf3e3da7ca99a0da6889e9231c7bfd0f6f227ad478902714c"
+   }
+  ],
+  "pnp_232_milkjug_a03_146_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7833e4e839083c6582cad2d4091002f23c76e2462a73efed0ea8000b743afc7b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a574cacf9569bf2159e3e8533e43836c4e78423a42684555bd062e4888887496"
+   }
+  ],
+  "pnp_232_milkjug_a03_147_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "0501f03f1aa077d6c4b227beba24608ab7b4ef735d90ca99c9391e569bb1881a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "280b219e7aa5cd1a31929c50a1d490cb5973900070a083fc96f12f33ea4ffc6f"
+   }
+  ],
+  "pnp_232_milkjug_a03_148_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "40e85a930ed1051d5b575d9ed1e83b0616fb280b14413a42e7d5127f622a6578",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "182087a61ceff994a4e9d31e9c2a0266432daaa715114d2d5e4eb62c29a9f6e8"
+   }
+  ],
+  "pnp_232_milkjug_a03_149_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "55518e89adaf82fcc6017a8bb5f72436eaad1219d2619f34f84e2bc5686b79bf",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1d109e509f0945bd0619558b37b406d8e359c072ab2ce6dfdbb46187304c1d9f"
+   }
+  ],
+  "pnp_232_milkjug_a03_150_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "645c0e3ca700aaa8da8bc25fa9ff10ea36295ca7c152b1133cc2840f0572b1e4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b3b78b4328383769d101b8660645edfec46aa36004b13622d9257e9a7e04de71"
+   }
+  ],
+  "pnp_232_milkjug_a03_151_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e86ce4e3062de84d4e4d185449699db8de72b5f2170af4e5ccd4967c390c0a07",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "479d7c28fa52fbc97b7ddf1cb0d5a29d35aa30470c4fa00975a166775f530b8e"
+   }
+  ],
+  "pnp_232_milkjug_a03_152_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "23db8df1abb82aa6439142bece5eabb168de8436ad477c4ac84b426e42e7aff4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f307683ddbc40c1030469ef967b0760f21977864b3ee1849ddde3db1567a3d4e"
+   }
+  ],
+  "pnp_232_milkjug_a03_153_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "303a1835ed1e0d15b95292fb2f80784cc2a04623b6e244369c6b97025391145d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "367b618108b654774cf7b67d46812a442e614ae2c2dc872500ce8282892a317c"
+   }
+  ],
+  "pnp_232_milkjug_a03_154_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "dd2d1ed9a910c68b571aa4b42b7d5c7edc266e5dde4ebdb4157c59f2596a841e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "093bf8b46bf5d8740a0a4e024d51259afd2d7e29e7710e61b4d7b16e910fbff1"
+   }
+  ],
+  "pnp_232_milkjug_a03_155_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5fa368fb7122f2560b036d4eaf78d62437e9e987b4ee2f4ebe68d4146891b7e0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fb137ee4db3ddf5fb8aad719c17af000edc2c766330eccd964c3f26f6b9ea125"
+   }
+  ],
+  "pnp_232_milkjug_a03_156_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d0ef93aa6a68d899c6ba68b2099c8809aab5930b3ace165a014f11d377552736",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0a1d36c0013f6a4da71aea1ae8eca2e7a09d6d72853f5e042e1eb70273f9d763"
+   }
+  ],
+  "pnp_232_milkjug_a03_157_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5eb724e49f8b13019baad13ee37b34651253da9b64d019e44e8eaa97f32a7b3f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b0a57f98146ba4474d8cf255c47a54a474870937a74996389004d74f628331fb"
+   }
+  ],
+  "pnp_232_milkjug_a03_158_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "60cf5e6d76d97b9f01a4e4fccc55c4d9441e0bb7c4485b4192f3e18e2e8344b8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ce3f45021661fb2e737fea8b5113a8ec017d835382522fa9d5eb1036e6d72eff"
+   }
+  ],
+  "pnp_232_milkjug_a03_159_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c881a2be6dd2e562e27dbc98571d6d4c3691ec23eeded1a4cbc5d3c2ed48e846",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ceb2e3cc30c158ac61d042bea530389c35c4cd963589069c646bbea0448473df"
+   }
+  ],
+  "pnp_232_milkjug_a03_160_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e340051b6c9ab15a8b9c1f27f7006a267da4043acdb96bc55bdd6f268b5c4e45",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "28a4752c0ffb04d579c5e5f21a7e8166121498f502b9d6232365f3c048f5c373"
+   }
+  ],
+  "pnp_283_utilityjug_a01_100_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "695c8140efd85add291924977d91037cca3a874c03102660a541225e71d59242",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f95043aed08771f457a607f8830c241aab021c1256bc5cb34f02453e7f72defb"
+   }
+  ],
+  "pnp_283_utilityjug_a01_101_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2bc194549aade8c42bb8ac5b91676b6575c0f185de204fca3b203549b9eee68d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2d3edaa2fee1b805d8cbb3a2007df11ca81c35c4dbaf51a6406582769414f350"
+   }
+  ],
+  "pnp_283_utilityjug_a01_102_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "6a2304eff03d0e1a07bbc9b557eacf1303254259a10a34b4b0da8d539c135ed6",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d6ba598205228e126eef4e4fe544232852442db36bdecda75d503a69800a68dd"
+   }
+  ],
+  "pnp_283_utilityjug_a01_103_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3d5d41e8cf8ab525dc724849619ec6eefeb48c58a4973e8b778562419f645bbd",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "75fdb15cf0fe60ea97a8d40e94743bd88b4dbef3a34a13b975e78a9ab7c0b79a"
+   }
+  ],
+  "pnp_283_utilityjug_a01_104_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "30b0ff289d32d86d3bda1efa4fb51aace608236ff7905297847aac3ceeb2d8d3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "83c94f0f06ab76c14139544b57b3267c434bd8e4cf48947440e86b4587251815"
+   }
+  ],
+  "pnp_283_utilityjug_a01_105_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "975a4c928781e9fea3ee4c24f23a1abb87e26bab7b7d0685b36d31813fa75b3b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ad634a97f5d5e39a294b32ab5839bb5e46042c496b6b3281d6ba66c5646ae4ff"
+   }
+  ],
+  "pnp_283_utilityjug_a01_106_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1a81f382d68c50f33119494d8a9ccbdfb41772dabdd2d2fa3b12626ea45ddf6b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "700b1018ed67016058f498d217a0615dfc486477adbffb7e3cdfab2e093d6b12"
+   }
+  ],
+  "pnp_283_utilityjug_a01_107_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4366d06ae84aa3e818d284c1d75a34c9565e947eaa208789cf52ec09859c1411",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b5fa61a82ac72c99ac465c54ced2905395ecea7b307ca7dd5cfba5654e2e1fec"
+   }
+  ],
+  "pnp_283_utilityjug_a01_108_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "80daf75908560e90fb29dc65fcf11e4c40febaf7ef6e870587a8d62cddec9874",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "22d4aa171fdaaae6eb573082f7a98ab7c8215096d60059c2467aca486579ac59"
+   }
+  ],
+  "pnp_283_utilityjug_a01_109_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a0e1d5249bcf96e33941b1747e81032d3ed1429ec7b5a67ee336cc48b6197fba",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a372391c95eac2cbd2eb421c5ef700e588723fb15107262190569f135beb8a1a"
+   }
+  ],
+  "pnp_283_utilityjug_a01_110_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "65c9b259474e9b6bc8cc94d62dce1bd81e9813410efec056b15937aa77cfe2d5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a19e773cc2222b1a165cb14e09f78d69c22254bdbc1ea8b43a726d2ec0ad74aa"
+   }
+  ],
+  "pnp_283_utilityjug_a01_111_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4916bdc7087f34cd584bba76d3bf97c02061f5d65c960a62399cb7bbc195f609",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f4a888173c00ed39f1ed2f65e9f9e5a1fea29f7629cf3fc4ce280a923d2920ef"
+   }
+  ],
+  "pnp_283_utilityjug_a01_112_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8abf809e521feb2a967f939b142f7520c05bdba3991a42857983e668ac1860db",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8be70353dd6edb2f24328207fb21f27b45196909f3e166694977fd2395b17928"
+   }
+  ],
+  "pnp_283_utilityjug_a01_113_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e2a0707a3fbe39cf02a422804c20cf25c914d8563fb75138bd29d7725fa77611",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1ef30d6c8131b73128c289391f23182337aa3639d661c7e2fadf1ae16ccf312a"
+   }
+  ],
+  "pnp_283_utilityjug_a01_114_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9c9fe48e0f091df3476b2b20ff4feb3dbcb7f005445460c0f6befb162c139c15",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "caf6ee4a7ea21e45c376b4b83149d63ec606444823ff35f1ab899ba5c5caf92e"
+   }
+  ],
+  "pnp_283_utilityjug_a01_115_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "140da61c551e7815f7d463e7e025ad9fb63074fd96fbf4a3d0dd6fba81bda6dd",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "16b8024db11748e229cfa30c232cb0cd91d52d0765e1de3ae0f1a1cab5092984"
+   }
+  ],
+  "pnp_283_utilityjug_a01_116_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2bb8e6b409a99dc3541e95857264a8f254416fc4e2a052eb1154656adb3906af",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2eb0109f8d5449e49cb3a00be48fa8b7f843a831d6caafc22e4886fb4b30b48a"
+   }
+  ],
+  "pnp_283_utilityjug_a01_117_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "68a56133cdddbe613daa998c28b6e0496a5459ae31293840fe453cce991ee791",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f28b7e782d0b6ac0af8c100f023c50e6c5805db1626fc45771469d6d92b62e61"
+   }
+  ],
+  "pnp_283_utilityjug_a01_118_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c6cab97443dafba796f6300f3504f7553362ca49947b235517daacaa6ea7800a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2d741e26e67ed8fa1df4ea410801d765862a0fc1342e807682301c047171b365"
+   }
+  ],
+  "pnp_283_utilityjug_a01_119_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b8cf3aad180f428041b1c186348ea8fe8d2d5195423acab6e22689a2006270e3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "182aca2d3318b16f7a9fbad2250328cc8f315fa291257d1c94ea652638cd7d97"
+   }
+  ],
+  "pnp_283_utilityjug_a01_120_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "051f00469a796d0734d9c505e0ecd59489534e39eace0d2fd1abeef9493541c5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a8c49ddae94654930364c4af807cdbd4eb79c807047149cf68b48020d278d803"
+   }
+  ],
+  "pnp_283_utilityjug_a01_121_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7471f2f0caed08dec8fd62ca2fa130f29dde6629bedde8e9d1d43879a9026787",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5baca6b731da6e6fd3fcb99e07dd01b72568e0656bdbe13c1d96e6642ed14406"
+   }
+  ],
+  "pnp_283_utilityjug_a01_122_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "84dc2009fd986e1783fee120985d254c1654f512b9a4e71986e69e835ebebafe",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d45f0c3654058799260d5235c08b8e0215803deba18bc7c77d2cd94ece95356d"
+   }
+  ],
+  "pnp_283_utilityjug_a01_123_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "05ce4933a583e8c278f684fb5e180885f6a52e60c89c7d5673013fd0bca0f8b8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d46f55f0192b1a4ee5444240c08b8a4172592293e3d804b80ef1fc21c2c2985d"
+   }
+  ],
+  "pnp_283_utilityjug_a01_124_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5f6fe5eee10efea9361fe9d7f9cef9fd3c7f72cdb7d2016adb8a2bd4ba9f0dc2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b5f9dca29e64a8a0fff2c3e468b0fac3a394183e05792436c1b735196804de62"
+   }
+  ],
+  "pnp_283_utilityjug_a01_125_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "0a99bb499ea6d27ae3f0732a609e05f8575f0261bd968d78965602eae8c5d942",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b325335541ab0e35f3de7813828fd9e6f56afe51fcde53c290086c1e486df96d"
+   }
+  ],
+  "pnp_283_utilityjug_a01_126_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "56ad46d3cd182a4384eb906333120d8db967d121dbc11fde2ebf0767e784a594",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c2e49018e4c955b3b07c845dbdb9fe41fa282e27373a855d72de5e0e971d2114"
+   }
+  ],
+  "pnp_283_utilityjug_a01_127_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "af39d0fbf2f264a8200a81b8f657c3f5a9bd654fb3dde304d3272ee61065cc37",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b8d0cb5303b872073fe78a7dc1d14a53fba9f0304070f16214e78441173f0863"
+   }
+  ],
+  "pnp_283_utilityjug_a01_128_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b8b06cf813e2e86e85238b26e8dbd09a3817cc6f5c0e629ddcb0975acd83ed6a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "fc3e2361b0ced5f1ae31bd46f29f89877c0696810a25fbdc143e88069c63d45b"
+   }
+  ],
+  "pnp_283_utilityjug_a01_129_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "64efcb27a29a0e9a3815e845c979663680a49614ce1dd26f4bdc8ba4b86c53bc",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "74a7c5cd6c96e61f547e03531d3dea141d7eda2e9ae664b7147b63ef208f64d8"
+   }
+  ],
+  "pnp_283_utilityjug_a01_130_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c8cd4aaf6befa25eb4ebaa131d78c4e3f36f66a701f2f04340bb4f7f9dc83806",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "09536fbc755973092d66fffd736f0161fd5b13ab7345c88ecbdab2992a44b2b8"
+   }
+  ],
+  "pnp_283_utilityjug_a01_131_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "208af57f316ade1e6cb809f79337b8e6bf722ece0e2b02c0d2b3b0164705f332",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "722d9dbc3ef905e6e97f2500b5819db23d8ba4d91fac247bebee6e01d0f37880"
+   }
+  ],
+  "pnp_283_utilityjug_a01_132_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "59ba546e3852b71763b4d122c7133e6842f27b7f221978539aeaa366e47be0d0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "00a7da80e5aad8756d0bf164a781d720dcc982e0a8b950634ac1c39d1875cb46"
+   }
+  ],
+  "pnp_283_utilityjug_a01_133_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2a4ec979f0ac9fc7280eef4d67b9cd44de6fd18beb46bef6f8a945a0cea8c3f3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "058961076d70b4231e8b1f5f5fcfdf42f0136d9ee295ef102710395f5d798ec0"
+   }
+  ],
+  "pnp_283_utilityjug_a01_134_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f23d64ac31c38ae168708ae7872484ebe63fdc6e342b3e6528bdb8bd7a4cfe43",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "69276b4b9a08fb8f37552187a50105d66fabe37c1e4e479a29ac692c4f06fc6a"
+   }
+  ],
+  "pnp_283_utilityjug_a01_135_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ba3b37c224c2463bc0c570dba5fcecb38727804c056f8af18a85b97d3d5225c4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "991cee53e66cd6c125eb6202748ad933cef533de712cb0373391d3b55f786180"
+   }
+  ],
+  "pnp_283_utilityjug_a01_136_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "55bb9d5ddee1d7137f7dad737d2364135d24b271cc2b75106f9b099bbaf5e9e5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ceb8e380e5491b790040922c946a8faf46e59beab7d48dbe81d1909786010d76"
+   }
+  ],
+  "pnp_283_utilityjug_a01_137_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7edcf21e59156bea5d0127a29fc574d5f91a8c2d1649fd220635907c2072953d",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "435edf397bcea52388f203178e7754e184b7c2d36d642dc69503c09ee8a8f352"
+   }
+  ],
+  "pnp_283_utilityjug_a01_138_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fb4dfd5170c721cdae9cd2884541beece403922ca051df599ec2cde5ce675015",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b0d2d971a2dae7f268e063b420f7408eff9367dd9af859714d573f5d25608cd2"
+   }
+  ],
+  "pnp_283_utilityjug_a01_139_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "cb2db7f248be9aa669661ca231fc0d4f25f812a18a314c166e0abc58b83899c2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "3f4ca9e3de73c0020315705da7e275ed2670fad96d91b6ed767a770c49cd4661"
+   }
+  ],
+  "pnp_283_utilityjug_a01_140_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e305f015f151327e6c874335aff8878135b8fd80b28ae6ef12226df4448bc81c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4079aae665dd522c367c04563266c62626f9675908616da696d4340c43b63fa0"
+   }
+  ],
+  "pnp_283_utilityjug_a01_141_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "cd18f5135e4a640f5a0b0723519e8488c746dfddf728235e3ca6822f71736c68",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "530f2fdd56cc5589e5aa8682dda2f0611aac5724eaafbda0c7497b25930681bb"
+   }
+  ],
+  "pnp_283_utilityjug_a01_142_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b5e8af809e07f07a777c95a535054ac48d4ca709d3ad5c9a40964a2a4307fa54",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "929fd75ddbfe52508f949b73c64fca01bbc8406f5b0c578f263a6f4dfd30ca6d"
+   }
+  ],
+  "pnp_283_utilityjug_a01_143_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "369b0a2cfd2f7150284311411d0ffcac48dffe308bc97e70140b3073ded00533",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8c47cac4caa6ba819104c975ff44cb361fe54a86e6cc0983c033803159cddeb1"
+   }
+  ],
+  "pnp_283_utilityjug_a01_144_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "271c7f076e1a413dd6a25f6b110835964aa2a04e8a8f46a61c43cae95b51a788",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "58bf824e5ceace9e0c28ab09c8aac528549de6cc7e2fef4ff0f2615fce8fa198"
+   }
+  ],
+  "pnp_283_utilityjug_a01_145_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "89dcf1ab17b0796fcc0eff2e67cc03cbae88ea47f3e585675263801a4bee4745",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f881c536840d6eff1866176b6433ceb9e6c88951cff27036d06fe10e0bedda11"
+   }
+  ],
+  "pnp_283_utilityjug_a01_146_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ab747fb688aa71cb9678222959b5b0065bfbd93b946b35caf1e1471b7c1bde96",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "9f6040dbb50d8fa25839678eecc6c682bf089cdb0611221851fdc3a5b2cc79e7"
+   }
+  ],
+  "pnp_283_utilityjug_a01_147_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "61c95577248b14aaf1748525cb2d5430b1492c01bc9ebbfafa99b76a467a70f8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f0efb542f9450e7530ebb394ccc4e3b1ab1f88d7cdeda8ee6355cf82e555a3e2"
+   }
+  ],
+  "pnp_283_utilityjug_a01_148_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e3ad43e91a88393ba17ac124014707d569d63c74e6e773aefd88bcb1c75b8dae",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4ff9b4e7a1478292d03c8e80369209aacb5bb333b17c527d9ac7bf14fb4d79b8"
+   }
+  ],
+  "pnp_283_utilityjug_a01_149_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2cdce4a31dcc349b1d24265c51bcb647e2f3c30eab3cc327248215fbe3b3b854",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "745708a9900e679e58d8c8fadca440c35d7383b9f09abdaea6176213e5f1ca99"
+   }
+  ],
+  "pnp_283_utilityjug_a01_150_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a58f52164a193d3339bbfbda40de9fecdad01d189db8699ed5dacdf156cf3b36",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "614f48354c2ac1d32458efe087512c6fcb0b83ee6c7997f63c735c2374f038e7"
+   }
+  ],
+  "pnp_283_utilityjug_a01_151_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "683ac4b43a893f57ebb0a122197dba43185e40c3a3571b5db51fd2c569bdb3ab",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "dc4bf948b7a7b14776c2b12801c60f7f78734d876d98022696ab7519ba175e8b"
+   }
+  ],
+  "pnp_283_utilityjug_a01_152_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "36844a27d7ae23056f7f34ccef387bf9d6db6ef7155a54d9a738dcd404d06311",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e9eafef12815076a2ccde34db1c64085969e9d0db5d2f5a328d4583215d292b8"
+   }
+  ],
+  "pnp_283_utilityjug_a01_153_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "55099cf01d64daf5dfe686b91ef2252a1895874d91b3b6f7b73bab8d44e0f165",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "886101d1273d16dc48b433ca67fcd5fbd47b2f9e8bb70a243f3284af23574a27"
+   }
+  ],
+  "pnp_283_utilityjug_a01_154_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "85807b026e19ff17f1b8fddd751b34fb1856b80d6fe96b4ce50ffe30aa1f258c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2245bf9ab41e64a9fb87dabae0b4d95486460d0e23c48da10f1f81681a60ae7d"
+   }
+  ],
+  "pnp_283_utilityjug_a01_155_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9ddddc545905861e23a6572862c537924db45e72a062fdb43b1bdc6e500695d7",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "379b2bddfaba84b338aefcc13bdfeb4f42035f2962ec47030ebecdca028ddc4a"
+   }
+  ],
+  "pnp_283_utilityjug_a01_156_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e05d04ea66ff78f83c3906862a4c3636ee726351bdd2ca18ddbf2c33ad1b921a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "1fd0ff078ce8445f48b158464deef672b5f33c424900dc0eec3f28e517c6e36e"
+   }
+  ],
+  "pnp_283_utilityjug_a01_157_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "96844b062a3d0e224c69b47809f155d2968e76a821c06b4f074535c060b580be",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a07614832a9e6e8010f03453ab23072369296281a30d1ec7ff5210ed7bfe1f3e"
+   }
+  ],
+  "pnp_283_utilityjug_a01_158_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ebc4aac2eb144919e972908254fdd337615292b5dd04bef3788385f5272d2abe",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "86b82d28ef8d1e4ac5aea7cf6afec515cb0b81c03d3429fe6a81eee2d7940c9d"
+   }
+  ],
+  "pnp_283_utilityjug_a01_159_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e8fbaf89e7ac20a9d16e53d691d0f23150e026493128d346f770a230fa247b75",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "78bd3e2bc5b341e933cb79c34bf05d5c3922869199085041ba96f4f9b82a8d86"
+   }
+  ],
+  "pnp_283_utilityjug_a01_160_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3c4c0af4f356c2e619026dd804840298e8416ec4c6d3dd489ad873d1e612c205",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0838527151b99e814994f9b1da107fc3d1dffa0b45d55477c3441c523bfaf019"
+   }
+  ],
+  "pnp_283_utilityjug_a01_161_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ca2986cd1f6b2dff2e0144775361834e2df87160e0bc30165fd165f3364b9f52",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "827b380ee0162be82bd6496aa665ed72d4bf15a739bd81d1ba9363ac32dd4d41"
+   }
+  ],
+  "pnp_283_utilityjug_a01_162_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "846f5a819445a08d02a9bbd1cc5c108b17a8a03e63cdf22b806ea595b04cc120",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a09c03e83985b140e82179a6e02827d709a603afcee819b0fed75fae3b5f9349"
+   }
+  ],
+  "pnp_283_utilityjug_a01_163_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "31f0e16c4b4b9baa700c23f694b25308d5e124c011ff3296c298b1b27277dad0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c571603b3a9f35788eb621d97518fa6cc14e6b7943d576a21069408e79d035f0"
+   }
+  ],
+  "pnp_283_utilityjug_a01_164_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3aafd45e773bf64ab450d7ddfad902fd8141874cfc3bc6bae2194055b157259f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6ec2bfc8528940177183e6285a1fc98ff5ba63208e48099c96605b9c3a752776"
+   }
+  ],
+  "pnp_283_utilityjug_a01_165_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8e25b69d3bfdd47627a4188915ba6dbaf42d520415c868d2060f2a2b2be60a96",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "18ad396623a1c7a20892df570b2fce5ae765696ff720f155a7426c8abf776ad8"
+   }
+  ],
+  "pnp_284_utilityjug_a02_100_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2064c249c43fa4d5791a2a2e1f647ee8e2448e246eff53a3353e072f171f51d8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0b8a433f0cbc514241db53bb2faa071f7ad8e9ce1c75bbcd60809e53960d8c70"
+   }
+  ],
+  "pnp_284_utilityjug_a02_101_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "08e67ed093cd831e01d2683dd7a18e2542ef99d8316a9fc2065cc3b88b284761",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c74a264dcdd7e2fba554b23dabf74c0871857470f764b512b2a6b4965fcec4e9"
+   }
+  ],
+  "pnp_284_utilityjug_a02_102_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7d8bed342c78e937fde2fd620e0cbdeef62ad1fe9e916508ccb8378d654a510f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "af274a02de7991a1c527a9f13deb4720909c625ab72a53bd529c025df060701a"
+   }
+  ],
+  "pnp_284_utilityjug_a02_103_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a9fafd98922147414456db55bbeaebd69c8ae12758b37e388720b017c91d61dc",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "649ac2d7af48e0f3ec8d0c696bf19ef581ba18c7521511adfe1a82fc96706866"
+   }
+  ],
+  "pnp_284_utilityjug_a02_104_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2b4a9d1264835a75e82bfd01226705364c49698e7b8beecb8c14616c144e5ca3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "0839fef38aa00540c36718df7b66ea2564e9282e62f87fdf994a1e9389eba05f"
+   }
+  ],
+  "pnp_284_utilityjug_a02_105_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "94df256aa9a6f2f4580d049dad2ee6113f58c25c1f3a8c8220803cb39b4b70d7",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7c6ab8149c68cc372a9cccd5fe3551a6a4927afc89d9d40f876368580df7807b"
+   }
+  ],
+  "pnp_284_utilityjug_a02_106_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "6f7e25be23aa1e6dc9e528cf15530138045030931c6781b694aba265ced4fd06",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "49fd495ff55a911535d99b889b1e279ae03c768bcba37d2bff8fc4756aa23e59"
+   }
+  ],
+  "pnp_284_utilityjug_a02_107_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "86bcb9aedd80d12ee79d99f364c799dbe1d00716ad48e728d12e5ef74597eae2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "12c7b9b0a68d3a17c4efc8b8e26e583b2400b7a6bc00411f244cfccaeec0efd1"
+   }
+  ],
+  "pnp_284_utilityjug_a02_108_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "d3763056008dff0efa9846f754e38f1e7fe24c00a76f88a0ac0d7012883ea1f8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "624d0d4be7e77c9b3a683d60f2f67d71895e8772e94b56b635c8d2a3f33ef4d0"
+   }
+  ],
+  "pnp_284_utilityjug_a02_109_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7d039cf30a050ec202f8a61484c6f890e3da87b93f24fe3b4fea932c979ddafc",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a966ab942f7fba0be66af842bc20335c4161852be436310bd2c612bd9308f0d8"
+   }
+  ],
+  "pnp_284_utilityjug_a02_110_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "3c4fa09c68ae4fcef71932135e96902591b594041a58397f17959d9b95bebb69",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b6d1e2350c88fc96466940940f83b27d9115458b75f7a24d35e55e0450aa4754"
+   }
+  ],
+  "pnp_284_utilityjug_a02_111_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2020df69d1b4de68041df01fea446ca3d9b6fb44701b0d836eaa24a3bce12f39",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f396fcf688e6c5ee941210cc2f43819f9b2b34af535ccfc75e1bfcd09ac05767"
+   }
+  ],
+  "pnp_284_utilityjug_a02_112_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "dc5e559916e6a7057457316085f1dc84217b7cda075ce03033e5be46beff8c33",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "60be90bd506d0567b36ed1db58ae26a321b9a86e6d7a1329d3f2f966864b9027"
+   }
+  ],
+  "pnp_284_utilityjug_a02_113_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "29331c56876f578f57bae5a08f02b9540fb76566445f335950866c274fd05e99",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2360c4ea94108689600254ab7ec2e0815d91cb3e5e2e74a28a504e205a21fa14"
+   }
+  ],
+  "pnp_284_utilityjug_a02_114_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "6409d2273d9c5b9cb2758cf919b89dcc25dcf2fc70752ac955a12d177985c61a",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e4e9836e3d2ca81197ea39e7ea62de68486f7881448b8113c194c06205dbe729"
+   }
+  ],
+  "pnp_284_utilityjug_a02_115_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9fe5f45fb05a1c2c6b96829d6967d075f3fffef96d48ab4efa3ff182a899fa9b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ad3df6919fc6d1fcf35063c43df763f0154c0ea672bfe845ec3f98ffe74945a3"
+   }
+  ],
+  "pnp_284_utilityjug_a02_116_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9fe461d6f72997d172e1a17d4c5a3f7fae54ae9378a70199c5cded770817ed03",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "748d72e8bf8b9424925ff0fa59bc38811bb0fa9e2bfec4e635365d6cae6b41c9"
+   }
+  ],
+  "pnp_284_utilityjug_a02_117_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "402bfdc891831124135388edd2a2d2bbd46bc3fe7e2edbf955fcd824387255b8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "800ef5b6b3f5ecca192dc91db0a733a38da86cb9047e24f8c8a156290a9ff21e"
+   }
+  ],
+  "pnp_284_utilityjug_a02_118_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2a246ea927d88f0faddc211d7447f7e4d4009a503267e7cad93cbf84085e616c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2eec009003ab47dc4b4ff6d340cbe0e5d32cfc484f6a35730cd8173554dfabc1"
+   }
+  ],
+  "pnp_284_utilityjug_a02_119_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f9497f98226e1b3b0a329c4bca53343e1470743af1fe644f66ddd859cdf01a66",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e6fa52643a6e295ce1113df359fe5f2c8444ab77a094a2785dd76951acbcd9e3"
+   }
+  ],
+  "pnp_284_utilityjug_a02_120_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "441eb6889a6c7822032b11ba7f299bcf47d6a4d2aa0c33a3f7cc20e498f7ea2b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e4f8d3b6f53de99f1a979fe5d30082245ead4b3fac85f74441b2592ab0bff683"
+   }
+  ],
+  "pnp_284_utilityjug_a02_121_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "93dd0d3bb693096394cef6a8846c36868ca58b4768240f010c640df396cd87ed",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ac7cd452c7290186cc8b828f92280c7542e6ec924931da81a9429b40a6acb998"
+   }
+  ],
+  "pnp_284_utilityjug_a02_122_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1057e5b40f62fac59ed45c1c9197fdba17446c25009d271c30631db9f02f1785",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ef8e1fa80d1a89183dc7af40b0e111f601e5eaeec01db126eb1ff02cd106009b"
+   }
+  ],
+  "pnp_284_utilityjug_a02_123_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f0609162216f62b8ff31e3fb4955906e1be7d8dc337a38dc9292bb564ddb1461",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "8c56b9022aef2cf9831ae1c9735493c1fea1a2d58f707572152589e1352e1ae0"
+   }
+  ],
+  "pnp_284_utilityjug_a02_124_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "98bd689885530dca0e152033de7e19fc92aa8846703ada89f0bb89af6898716e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5f1d44b374684ef11b19511d4b93dc13e32647aef4108605dfae24a444539e0b"
+   }
+  ],
+  "pnp_284_utilityjug_a02_125_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2a241b03dab9bd0ba2ee90c9e1893d22e2a8fc9d39ded1a8e0849655ecd30d06",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "a6908222a6ed0114be30ec29f943ae7dd1897cd9957b0f50576b676e531a8748"
+   }
+  ],
+  "pnp_284_utilityjug_a02_126_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "71cbaa5458182f75b87f406f9799b88b0665460086aef6130a8866989c2996da",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "dcce3e22a1f7c0da11a8ad64c7c89e5ec160e5311ee81d2b54ea162c1e97893a"
+   }
+  ],
+  "pnp_284_utilityjug_a02_127_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fecdddff874f81308b0f8c85753834207deef649ed8aec0ae7fb3f4c97310f51",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2692d27ed557ccc788e656f07c4ad8d82092e8b012823feba0e3cc1fefb86215"
+   }
+  ],
+  "pnp_284_utilityjug_a02_128_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "86edfbf69e052112eea9ee84fd3e2df2d427c55d8422b1a1b486526f6c9b89b7",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "c8982197b4261bce5e62064203430427cecc5e2595fd4d39be8ab50695879e37"
+   }
+  ],
+  "pnp_284_utilityjug_a02_129_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "72bcc693ec468f2db7498508581db614aa667352d95fdf4d11c5a7d9e883b777",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "68ea542f2c10592417bad6c441e53f58a33a2a64a0c4d510f1a42e74f8b5d041"
+   }
+  ],
+  "pnp_284_utilityjug_a02_130_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "38e6e281b3d1851588648e3613613a038ad12555ec4b61b242104cea57f748cc",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "551d27678bd605409326f3853073ae9b7b0fbea5fab89b7a8e9da8f3426660b0"
+   }
+  ],
+  "pnp_284_utilityjug_a02_131_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c306ae173e6319078b1d4cab527b5ffc5f2eee863b6e6e20a7112df5d4867a40",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f31f2e945aa637e2dd2c5a3da8f8b66baa9d1722ceda26e6ebc3cd947311fa6c"
+   }
+  ],
+  "pnp_284_utilityjug_a02_132_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ac9d0d7adb4b835d98f9da5b4f317ac669ddcaad94aba2c19881c55083b5f5ed",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "df8bc52845da6a07f7c82cedd00844308bd001ae4d59958f29f36a3a175ad566"
+   }
+  ],
+  "pnp_284_utilityjug_a02_133_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "9e55d1a09061c734593cea26e4352b075f79b8da4118331f627f19634e256687",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e7d5fd39acdb7726c520f89edf448b46c56b8330e7ccc6f1390eb6611022e139"
+   }
+  ],
+  "pnp_284_utilityjug_a02_134_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "dcb733e2b9caf857d0a3b6ddc5b30991f96f43872d92b55a90c009590ef6de4e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "42a68fd1cc57cec2753129e615fe0b66d349f3ad02e8237f84aad60194536b17"
+   }
+  ],
+  "pnp_284_utilityjug_a02_135_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2afa9fd0a79d713dbdc85b1bd2a35aa0115ed897c5745c74fee92acf001f7c30",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "cee044b37de6beaa3f14db7f6e9d776e5574d80cf8b73473146ac1b82573fa3d"
+   }
+  ],
+  "pnp_284_utilityjug_a02_136_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "7737de86e74f86d502e798e4bcdef0c0fa018b971b1e07decc4fc180398b7068",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "ad217044241d712eab04d7c0375d05a61f0a629ed11bc476297e915eea5718ed"
+   }
+  ],
+  "pnp_284_utilityjug_a02_137_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "193e559f73ee98a3e1670a5b0013d182ce6f6f38c57f9894a795c47da500beca",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4b1f6ee20c2ef54b5bbbb1444aa84905327f9627ece0c1689bd9ebe6910b4d76"
+   }
+  ],
+  "pnp_284_utilityjug_a02_138_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1d29ea440ca1fbcfc512419f8231b6472367b99a21730763e33b36bd2bf7ce57",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "272b69514e254be833c5f489a06f8ee3f2d5bf01fecb348ca4670c9512d6fc84"
+   }
+  ],
+  "pnp_284_utilityjug_a02_139_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "1b4c778ebf55ddeb788c42cadf88c8266d3f3bb721bed4aa68cee23927592ea5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6591433f896fa8b1d970d6239cd2451d85aa0dffc68e9800bebd3a5056a417b8"
+   }
+  ],
+  "pnp_284_utilityjug_a02_140_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "b0e121099a101dd54d1fe8ba2e8ca232b59001a56138eba4adc6676039d791a4",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6ce48a2fbb257949409b470e5b1129e82c72bec9f606c5afe40c08c3e07cfda6"
+   }
+  ],
+  "pnp_284_utilityjug_a02_141_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "f69d986a538a8c16e708dff4673d8cd53cb93a09662f2baa3a63d06d07442231",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "6df40be9eb06ddb0d74ccf0f77a22dd8ca7e795cdefc0065587d3b8192954945"
+   }
+  ],
+  "pnp_284_utilityjug_a02_142_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a711c0a5a30b811782ffead7ba7b6ab43ee7827c6fc24615a9bd2b46a2f86141",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b7d60d6cd161925dce27fba508cf7e86f130fe1d0ab07dd9939a16e34851c287"
+   }
+  ],
+  "pnp_284_utilityjug_a02_143_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "ffca59ec3573c8c45dcd069f127138e8780f9a6c65462c943c7766585c6436a3",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "52bf21e5e2c9033e4ba74253d39bf8ea9c6d0c900a698d28aa55c0a3aa759a85"
+   }
+  ],
+  "pnp_284_utilityjug_a02_144_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "67dcd002ac743ec922b2b94907192092b5feae4b1f89ac89de5e0ae2b175644e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2a46ec6759e6abe7006e1713f1500e6d4ea7749c2d2450f70ed6cada2edff825"
+   }
+  ],
+  "pnp_284_utilityjug_a02_145_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "af1e72191b4a6afb296edc8ad22c91882723fc06f6cf5b3d49b274b1dd30f0c5",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "2c3bdc678d293e1e05424ba9078be6e80cebf6914cee4e583942a60addd9ad5f"
+   }
+  ],
+  "pnp_284_utilityjug_a02_146_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "c5398b56fcbe46d920bb46ef871c70768e4f1fb9cef36e90fd06a8c75389adca",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "72bd1e86dfb0f7debeceff0476cad3a1ba609e828ee14d2c2b1c5f2b22fdd414"
+   }
+  ],
+  "pnp_284_utilityjug_a02_147_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fc8fb2758e178390d511f31c008718de1b02973b07a66edf0ff70eb85382c375",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "035197c59ed357f44141e454e88ab3c769bd0790ea61663e230b25af430268f3"
+   }
+  ],
+  "pnp_284_utilityjug_a02_148_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "5236f3651dc6b1b7c4f7cc276c0b3f6a7bbea9491661ad70ab1317a4df2f08fd",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7c3105a671fb905b183fa724e7cf6ddd46be9a551fab51d41a4fbb97177cb9e8"
+   }
+  ],
+  "pnp_284_utilityjug_a02_149_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "fea9948e199bd604a9c7b88f7345ce4326c52cb3053e87e2b5e702ce2d2210f2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f6862409a9de0c6965d0df23db4c336b2b9af8d1831e397a1d05b0e90226679c"
+   }
+  ],
+  "pnp_284_utilityjug_a02_150_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "42adebae1434e942972c5991f327023388ae31252664e82baafd52bb35822cbe",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "22c618c812f09b571f60a84ea185a81ee8c1a0539db60ecb07b5984af393c632"
+   }
+  ],
+  "pnp_284_utilityjug_a02_151_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "a127cbbc576614fce5eb7493d829fbefef51f2147f57a3afb5693ca6eeca175f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "7f770ff252ac1db5d35b6045e2b32299b6cc5ed486bfd7cc4003bb1a15620c11"
+   }
+  ],
+  "pnp_284_utilityjug_a02_152_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "26a72a4e1d879f12bddff6686131128bd548ecf4d796aa1682bebd558c56e8c8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "5cabe9176d3511cf46d97670e71b6f1189d37e7324046345ce40ca2b75a19b59"
+   }
+  ],
+  "pnp_284_utilityjug_a02_153_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "765c185189ea97ad5121caceb033dd9be96d14d7706cc764dacb53ec61ad8f6f",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f4615fc8cde4265ecf1b269f04a26c95b251482bd431d4e3550f71c806a8ba7b"
+   }
+  ],
+  "pnp_284_utilityjug_a02_154_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e2be25d452047fa7fc449a83241bee8270e0a0a3442795c377e030f5bcb750ac",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "575bf21157b34c43a8389c3b47e8af52cdb8761ec402324cdee75608d9d3486d"
+   }
+  ],
+  "pnp_284_utilityjug_a02_155_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "8d909c2a10de9cdc1d1635820caa94feecbc1ea285968065459e27fc42357263",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "3d488c690639e24620e0077af8fd27c7fa7578cce9e2d53d360e0aa0167b3634"
+   }
+  ],
+  "pnp_284_utilityjug_a02_156_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "19b16a6af03088748819781af44d00cea202e550a09760d63ff9670e4031ae61",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "bec411a6c1aa3fb627a976107987449b10f263e6178f39645a4cfd28928284bd"
+   }
+  ],
+  "pnp_284_utilityjug_a02_157_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "51fd213cca2f078f56dbe1c1649ddda60cfe8b2347230016361968e3eae32f88",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "b749228722666e378bf17fbc1844c893de946423013ea56c9fba0abc5379bd4a"
+   }
+  ],
+  "pnp_284_utilityjug_a02_158_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "bde2b57d509d9a455efc636560dd714b2b9516e7f61180d88d4ff180d9388a81",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "196a0da1c0b8048b8281d95088f7e94226eb5d9c9a69d065f391eb31684303bd"
+   }
+  ],
+  "pnp_284_utilityjug_a02_159_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "2d5e2049e1803fc339d9df0b9e5983035f0b7fa75a5438af5cc737e04192dc6b",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "322e4cfc7ffce89248079cd4dbe08f116d320baff24304b56a500056026c7a03"
+   }
+  ],
+  "pnp_284_utilityjug_a02_160_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "4b3fe46d647e03cd3c956a42870632b9931cc02c20cd487b7041ca30f250ee3e",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "186ce015116fbdc333dad985292ee2231afc1d35674bb2064fa288421af445af"
+   }
+  ],
+  "pnp_284_utilityjug_a02_161_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "85e325a2ade63ee11769144232727996efe807b80a9ac6e6bd18b89b507e77e0",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "794fbd68ac253ed7677ad6303d26896bc598de63aacaa2a78223f4d16f18527a"
+   }
+  ],
+  "pnp_284_utilityjug_a02_162_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "522f836a8f0e28120d3fad97c69213ac960d931b76025c4781a7571bffbc8db2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "e132a99f66e964b95bc74b7db1a2216ce27763ac3bee0a34907952aa4bd1827a"
+   }
+  ],
+  "pnp_284_utilityjug_a02_163_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "93c8ab85c8e5def7131918055bd9e09325fd383ed87e3d30ba3cb8f903504fa8",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "d90e84c83fac8c99baa19b9f5d7e86db60d60d2892c48b0b421a87e8bcadd71f"
+   }
+  ],
+  "pnp_284_utilityjug_a02_164_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "eb2bb0a834c6e6bff575e194f354f39b798284a2e3aaa6aa3c52ca78f96d7857",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "f2feb2b63d73b5cdce8e395e4e64fd401264110e6492c082419e00206f3063f2"
+   }
+  ],
+  "pnp_284_utilityjug_a02_165_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "e43450a9321f0898ab3263b07f687eaf262645b81b987f8856077f039e430871",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "4054df952c3415f50c11533ebac09c9b63996986bbf859077bd0d65704f3661b"
+   }
+  ],
+  "pnp_284_utilityjug_a02_166_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "baa8f7ddf831d57ee664799420cc421ef74ff6c6b42d96d617fd4b76e5e2d78c",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "813a669b5fa9b09d10ebfcfd2b802114f3e887b04d376b153710cc5421e2c2f3"
+   }
+  ],
+  "pnp_284_utilityjug_a02_167_task.py": [
+   {
+    "kind": "changed_instruction",
+    "neutral_sha256": "0db52e1cc91f8a2a1575d9a531e61654c5f07bc21396c42bd05efc9362da64b2",
+    "reason": "prompts rewritten to plain object names (2026-11-27)",
+    "recorded_sha256": "df1b290a616c7b931235707aef80ceaabf5c8cd835e84d3a5857b73f6783baf4"
+   }
+  ]
+ },
+ "schema_version": 1
+}
