@@ -25,6 +25,7 @@ import hashlib
 import json
 import os
 import re
+import shlex
 import signal
 import socket
 import subprocess
@@ -135,13 +136,46 @@ def finished(folder, tasks):
     return set(tasks) <= done
 
 
-def client_command(args, tasks, label, folder, arm=None, gamma=0.0):
-    steer = ["--mode", "pps", "--gamma", f"{gamma:g}", "--arm", arm] if arm else ["--mode", "none", "--gamma", "0.0"]
+def client_command(args, tasks, label, folder, arm=None, gamma=0.0, gpu=None, mode=None):
+    steer = ["--mode", mode or args.mode, "--gamma", f"{gamma:g}", "--arm", arm] if arm else ["--mode", "none", "--gamma", "0.0"]
     return [str(REPO / ".venv/bin/python"), "policies/pps/run.py", "--remote-host", "localhost",
-            "--remote-port", str(args.port), *steer, "--headless", "--device", f"cuda:{args.client_gpu}",
+            "--remote-port", str(args.port), *steer, "--headless", "--device", "cuda:0",
             "--num-envs", "1", "--num-runs", "1", "--video-mode", "none", "--task-dirs", "single_pnp_v2",
             "--pps-task", label, "--output-folder-name", folder,
-            *(["--kit_args", NO_RATE_LIMIT] if args.no_rate_limit else []), "--task", *tasks]
+            *(["--open-loop-horizon", str(args.open_loop_horizon)] if args.open_loop_horizon else []),
+            f"--kit_args={pin_kit_args(args.slots[0] if gpu is None else gpu, args.no_rate_limit)}", "--task", *tasks]
+
+
+def pin_kit_args(gpu, no_rate_limit):
+    """Kit arguments that keep a simulation's renderer on one GPU (as tools/simple_pnp_v2/run_pinned.py does).
+
+    --device alone does not: Kit renders on every GPU it can see through Vulkan, whatever CUDA_VISIBLE_DEVICES
+    says, and with the simulation's CUDA context on another card a second simulation runs out of memory. The
+    client's CUDA side is pinned by CUDA_VISIBLE_DEVICES (see client_env) and then addressed as cuda:0. Written
+    as one --kit_args=VALUE token, because argparse reads a separate value starting with -- as an option.
+    """
+    kit = f"--/renderer/multiGpu/enabled=false --/renderer/activeGpu={gpu}"
+    return f"{kit} {NO_RATE_LIMIT}" if no_rate_limit else kit
+
+
+def client_env(gpu):
+    return {**os.environ, "OMNI_KIT_ACCEPT_EULA": "Y", "CUDA_VISIBLE_DEVICES": str(gpu)}
+
+
+PHYSX_GPU_FAILURE = (b"PxgCudaDeviceMemoryAllocator failed", b"Scene state is corrupted")
+
+
+def physx_failed(log_path, offset):
+    """(failed, new offset): whether the log gained a PhysX GPU allocation failure since offset.
+
+    PhysX does not exit when it cannot allocate GPU memory: the scene is corrupted, every later episode
+    runs to the step limit without the object moving, and is recorded as an ordinary failure.
+    """
+    start = max(0, offset - 64)  # overlap, so a marker split across two reads is still found
+    with open(log_path, "rb") as stream:
+        stream.seek(start)
+        chunk = stream.read()
+    return any(marker in chunk for marker in PHYSX_GPU_FAILURE), start + len(chunk)
 
 
 def port_open(port):
@@ -155,7 +189,14 @@ def main(argv=None):
     parser.add_argument("--object", required=True, help="Object name as in the v2 task files, e.g. utilityjug_a01")
     parser.add_argument("--pair", action="append", default=[], metavar="NAME=DIR", required=True,
                         help="A trained pair: a short arm name and its folder (v_ref/, v_task/); repeat")
-    parser.add_argument("--gammas", type=float, nargs="+", default=[0.4], help="Steering strengths (default 0.4)")
+    parser.add_argument("--gammas", type=float, nargs="*", default=[0.4],
+                        help="Steering strengths of --mode (default 0.4; may be empty when --naive-gammas is given)")
+    parser.add_argument("--naive-gammas", type=float, nargs="*", default=[],
+                        help="Also run every pair in naive mode at these gammas, in the same invocation and server "
+                             "(naive at 1 is the task proxy alone)")
+    parser.add_argument("--mode", choices=["pps", "naive"], default="pps",
+                        help="Steering of the pair arms: pps adds gamma*(v_task - v_ref); naive adds gamma*(v_task - v_base), "
+                             "so naive at gamma 1 is the task proxy alone. Naive runs are named <pair>_naive_g<gamma>")
     parser.add_argument("--layouts", default=None, help="Layout indices, e.g. 0-49 (default: all) or 0,3,7")
     parser.add_argument("--tag", default=date.today().strftime("%Y%m%d"), help="Suffix of the output folders")
     parser.add_argument("--prefix", default=None, help="Output folder prefix (default pps_v2_<object>)")
@@ -165,8 +206,10 @@ def main(argv=None):
     parser.add_argument("--pps-task", default=None, help="Noise-key label (default: the pairs' training task)")
     parser.add_argument("--port", type=int, default=8018)
     parser.add_argument("--server-gpu", type=int, default=1)
-    parser.add_argument("--client-gpu", type=int, default=0)
-    parser.add_argument("--parallel", type=int, default=3, help="Simulations at once on the client GPU (default 3)")
+    parser.add_argument("--client-gpu", type=int, nargs="+", default=[0],
+                        help="GPU of the simulations. One value: --parallel simulations on it. Several values: one "
+                             "simulation slot per value, e.g. 0 0 1 runs two on GPU 0 and one on GPU 1 (--parallel ignored)")
+    parser.add_argument("--parallel", type=int, default=3, help="Simulations at once on a single --client-gpu (default 3)")
     parser.add_argument("--stagger-s", type=float, default=90.0, help="Delay between simulation starts")
     parser.add_argument("--server-mib", type=int, default=9500, help="Free memory the server needs on its GPU")
     parser.add_argument("--client-mib", type=int, default=7000, help="Free memory one simulation needs on its GPU")
@@ -174,10 +217,15 @@ def main(argv=None):
                         help="Run every simulation without Kit's wall-clock rate limiter (faster; see docs/pps_proxy_evaluation.md). "
                              "Applies to the base run too; the default prefix gains _fast so that such runs are "
                              "not paired with rate-limited ones by accident")
+    parser.add_argument("--open-loop-horizon", type=int, default=None,
+                        help="Actions executed per predicted chunk, for every run including base (default: the "
+                             "client's pi05 default, 15). When set, the default prefix gains _h<N> so such runs are "
+                             "not paired with full-chunk ones by accident")
     parser.add_argument("--no-wait", action="store_true", help="Fail rather than wait when a GPU lacks free memory")
     parser.add_argument("--no-verify", action="store_true", help="Skip hashing the checkpoints")
     parser.add_argument("--dry-run", action="store_true", help="Print the server and client commands and stop")
     args = parser.parse_args(argv)
+    args.slots = args.client_gpu * args.parallel if len(args.client_gpu) == 1 else list(args.client_gpu)
 
     number, classes = object_tasks(args.object)
     picked = parse_layouts(args.layouts, len(classes)) if args.layouts else list(range(len(classes)))
@@ -199,18 +247,24 @@ def main(argv=None):
         print(f"pair {pair['name']}: task {pair.get('task')}, {pair.get('steps')} steps on {pair.get('dataset_rows')} "
               f"rows, data {str(pair.get('dataset_digest'))[:12]}, prompt {pair.get('prompt')!r}", flush=True)
 
-    prefix = args.prefix or f"pps_v2_{args.object}" + ("_fast" if args.no_rate_limit else "")
+    prefix = args.prefix or (f"pps_v2_{args.object}" + ("_fast" if args.no_rate_limit else "")
+                             + (f"_h{args.open_loop_horizon}" if args.open_loop_horizon else ""))
     report_dir = REPO / "output" / f"{prefix}_eval_{args.tag}"
     base_dir = args.base_run.resolve() if args.base_run else REPO / "output" / f"{prefix}_base_{args.tag}"
     if args.base_run and not finished(base_dir, tasks):
         parser.error(f"--base-run {base_dir} does not hold every requested layout")
     runs = [] if args.base_run else [{"name": "base", "folder": base_dir.name,
+                                      "client": (base_dir.name, None, 0.0, None),
                                       "command": client_command(args, tasks, label, base_dir.name)}]
-    for gamma in args.gammas:
+    sweeps = [(args.mode, gamma) for gamma in args.gammas] + [("naive", gamma) for gamma in args.naive_gammas]
+    for mode, gamma in sweeps:
         for pair in pairs:
-            folder = f"{prefix}_{pair['name']}_{gamma_tag(gamma)}_{args.tag}"
-            runs.append({"name": f"{pair['name']}@{gamma:g}", "folder": folder, "gamma": gamma,
-                         "command": client_command(args, tasks, label, folder, pair["name"], gamma)})
+            steer = "" if mode == "pps" else f"_{mode}"
+            folder = f"{prefix}_{pair['name']}{steer}_{gamma_tag(gamma)}_{args.tag}"
+            runs.append({"name": f"{pair['name']}{steer.replace('_', '@')}@{gamma:g}", "folder": folder, "gamma": gamma,
+                         "mode": mode,
+                         "client": (folder, pair["name"], gamma, mode),
+                         "command": client_command(args, tasks, label, folder, pair["name"], gamma, mode=mode)})
     server_env = {"PORT": str(args.port), "SERVER_GPU": str(args.server_gpu), "MODE": "none", "GAMMA": "0.0"}
     server_command = [str(SERVER), *(x for p in pairs for x in ("--arm", f"{p['name']}={p['v_ref']},{p['v_task']}"))]
     todo = [run for run in runs if not finished(REPO / "output" / run["folder"], tasks)]
@@ -218,14 +272,15 @@ def main(argv=None):
     if args.dry_run:
         print(" ".join(f"{k}={v}" for k, v in server_env.items()), " ".join(server_command))
         for run in todo:
-            print("OMNI_KIT_ACCEPT_EULA=Y", " ".join(run["command"]))
+            print(f"OMNI_KIT_ACCEPT_EULA=Y CUDA_VISIBLE_DEVICES={args.slots[0]}", shlex.join(run["command"]))
+        print(f"simulation slots (GPU per slot): {args.slots}")
         return 0
 
     report_dir.mkdir(parents=True, exist_ok=True)
     revision = subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO, capture_output=True, text=True).stdout.strip()
     (report_dir / "evaluation.json").write_text(json.dumps({
-        "object": args.object, "layouts": picked, "tasks": tasks, "pps_task": label, "gammas": args.gammas,
-        "pairs": pairs, "base_run": str(base_dir), "rate_limiter": not args.no_rate_limit, "server": {"env": server_env, "command": server_command},
+        "object": args.object, "layouts": picked, "tasks": tasks, "pps_task": label, "mode": args.mode, "gammas": args.gammas, "naive_gammas": args.naive_gammas,
+        "pairs": pairs, "base_run": str(base_dir), "rate_limiter": not args.no_rate_limit, "open_loop_horizon": args.open_loop_horizon, "server": {"env": server_env, "command": server_command},
         "runs": runs, "robolab_revision": revision, "started_unix_s": time.time()}, indent=1) + "\n")
     failed = []
     if todo:
@@ -248,29 +303,46 @@ def main(argv=None):
             print(f"server up on port {args.port} (GPU {args.server_gpu})", flush=True)
             queue, last_start = list(todo), 0.0
             while queue or active:
-                for run, process in list(active):
+                for slot in list(active):
+                    run, process = slot["run"], slot["process"]
+                    broken, slot["offset"] = physx_failed(slot["log"], slot["offset"])
+                    if broken and process.poll() is None:
+                        print(f"{run['name']}: PhysX GPU allocation failure on GPU {slot['gpu']}; stopping it. Episodes "
+                              f"recorded after the failure are not valid; see {slot['log']}", flush=True)
+                        process.terminate()
+                        process.wait()
+                        failed.append(f"{run['name']} (PhysX GPU failure)")
                     if process.poll() is not None:
-                        active.remove((run, process))
+                        active.remove(slot)
                         complete = finished(REPO / "output" / run["folder"], tasks)
                         print(f"{run['name']}: client exit {process.returncode}, "
                               f"{'complete' if complete else 'INCOMPLETE'}", flush=True)
-                        if not complete:
+                        if not complete and not broken:
                             failed.append(run["name"])
                 if server.poll() is not None:
                     raise SystemExit(f"The PPS server died ({server.returncode}); see {report_dir / 'server.log'}")
-                if queue and len(active) < args.parallel and time.time() - last_start >= args.stagger_s:
-                    wait_for_memory(args.client_gpu, args.client_mib, f"run {queue[0]['name']}", not args.no_wait)
+                free_slots = list(args.slots)
+                for slot in active:
+                    free_slots.remove(slot["gpu"])
+                if queue and free_slots and time.time() - last_start >= args.stagger_s:
+                    # the GPU with the most free slots first, so the simulations spread over the cards
+                    gpu = max(free_slots, key=free_slots.count)
+                    wait_for_memory(gpu, args.client_mib, f"run {queue[0]['name']}", not args.no_wait)
                     run = queue.pop(0)
-                    with (report_dir / f"client_{run['folder']}.log").open("a") as log:
-                        process = subprocess.Popen(run["command"], cwd=REPO, stdout=log, stderr=subprocess.STDOUT,
-                                                   env={**os.environ, "OMNI_KIT_ACCEPT_EULA": "Y"})
-                    active.append((run, process))
+                    folder, arm, gamma, mode = run["client"]
+                    command = client_command(args, tasks, label, folder, arm, gamma, gpu=gpu, mode=mode)
+                    log_path = report_dir / f"client_{run['folder']}.log"
+                    with log_path.open("a") as log:
+                        offset = log.tell()
+                        process = subprocess.Popen(command, cwd=REPO, stdout=log, stderr=subprocess.STDOUT,
+                                                   env=client_env(gpu))
+                    active.append({"run": run, "process": process, "gpu": gpu, "log": log_path, "offset": offset})
                     last_start = time.time()
-                    print(f"{run['name']}: started -> output/{run['folder']}", flush=True)
+                    print(f"{run['name']}: started on GPU {gpu} -> output/{run['folder']}", flush=True)
                 time.sleep(5)
         finally:
-            for _, process in active:
-                process.terminate()
+            for slot in active:
+                slot["process"].terminate()
             try:
                 os.killpg(server.pid, signal.SIGTERM)
             except ProcessLookupError:
