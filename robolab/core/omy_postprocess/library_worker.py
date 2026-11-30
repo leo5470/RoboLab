@@ -34,7 +34,8 @@ class VideoQueue:
         with self.connect() as db:
             db.execute("UPDATE jobs SET active=0")
             for row in self.catalog.rows.values():
-                if row["kind"] != "generated":
+                # Collected recordings are rendered only when their folder opts in (library_labels.json "videos").
+                if row["kind"] != "generated" and not row.get("_render_videos"):
                     continue
                 try:
                     signature = json.dumps({"source": self.catalog.signature(row), "render_profile": VIDEO_RENDER_PROFILE})
@@ -63,7 +64,7 @@ class VideoQueue:
                 self.catalog.rows.get(item[0], {}).get("_source", ""), item[0]))
             for key, _ in pending:
                 row = self.catalog.rows.get(key)
-                if not row or (run and Path(row["_run"]).resolve() != Path(run).resolve()):
+                if not row or (run and (not row.get("_run") or Path(row["_run"]).resolve() != Path(run).resolve())):
                     continue
                 db.execute("UPDATE jobs SET status='running',attempts=attempts+1,updated=? WHERE id=?", (time.time(), key))
                 return dict(row)

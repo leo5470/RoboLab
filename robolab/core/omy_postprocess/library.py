@@ -30,11 +30,13 @@ def save_json(path, value):
 
 
 class DemoCatalog:
-    def __init__(self, collected, generated, state_dir, refresh_s=30):
+    def __init__(self, collected, generated, state_dir, refresh_s=30, image_roots=()):
         self.collected = [Path(p).resolve() for p in collected]
         self.generated = [Path(p).resolve() for p in generated]
         self.state_dir = Path(state_dir).resolve()
-        self.roots = self.collected + self.generated + [self.state_dir]
+        # image_roots: readable for pre-rendered frames named by a selection (never scanned).
+        self.image_roots = [Path(p).resolve() for p in image_roots]
+        self.roots = self.collected + self.generated + [self.state_dir] + self.image_roots
         self.refresh_s = refresh_s
         self.lock = threading.RLock()
         self.rows, self.warnings, self.updated = {}, [], 0
@@ -146,9 +148,25 @@ class DemoCatalog:
                         if family == session or family.isdigit() or family.startswith("SimplePnp"):
                             task_label = re.sub(r"^SimplePnp\d+|\d{2}Task$|Task$", "", info["task"])
                             family = re.sub(r"(?<!^)(?=[A-Z][a-z])", "_", task_label).lower()
+                        layout, render, cached = None, False, {}
+                        labels = self.labels(root, path)
+                        if labels:
+                            # Opt-in override (library_labels.json in a recording folder or its parents).
+                            family = labels.get("family", family)
+                            session = labels.get("session", session)
+                            match = re.search(labels.get("layout_regex", r"$^"), info["task"])
+                            layout = match[1] if match else None
+                            # "videos": queue these recordings for the video worker; "images": pre-rendered
+                            # frames per "<source file>::<group>" (the worker re-checks them before reuse).
+                            render, cached = bool(labels.get("videos")), labels.get("images", {})
                         for ep in info["episodes"]:
-                            row = self.base(path, ep["group"], "collected", family, info["task"], session)
+                            row = self.base(path, ep["group"], "collected", family, info["task"], session, layout)
                             row.update(outcome=ep["outcome"], sample_count=ep["samples"])
+                            if render:
+                                row["_render_videos"] = True
+                                image = cached.get(f"{path.resolve()}::{row['_group']}")
+                                if image:
+                                    row["_images"] = str(Path(image).resolve())
                             rows[row["id"]] = row
                     except (OSError, ValueError, KeyError) as error:
                         self.warnings.append(f"{path}: {error}")
@@ -166,7 +184,7 @@ class DemoCatalog:
                         row.update(attempt_id=ep["attempt_id"], outcome=ep.get("outcome", row["outcome"]))
                         row["_video"], row["_poster"] = media.get(ep["attempt_id"], (None, None))
                         image = dataset.parent / ep.get("images", "")
-                        if image.is_file():
+                        if image.is_file() and not row.get("_images"):
                             row["_images"] = str(image.resolve())
                 except (OSError, ValueError, KeyError) as error:
                     self.warnings.append(f"{dataset}: {error}")
@@ -185,11 +203,17 @@ class DemoCatalog:
                             canonical = selection.parent / canonical
                         if not self.allowed(source) or not self.allowed(canonical):
                             raise ValueError("Selection source is outside configured roots")
-                        row = self.base(source, group, "generated", ep["family"], ep["task"], selection.parent.name)
+                        row = self.base(source, group, "generated", ep["family"], ep["task"], selection.parent.name,
+                                        str(ep["layout"]) if ep.get("layout") is not None else None)
                         row["id"] = ep.get("catalog_id") or identity(canonical, group)
                         row["_canonical"] = str(Path(canonical).resolve())
                         row.update(seed=ep.get("seed"), tier=ep.get("tier"), selected=True,
                                    _run=str(selection.parent), outcome="success")
+                        if ep.get("images"):
+                            # Pre-rendered frames (e.g. a training export's render cache); the video
+                            # worker still checks their manifest against this source before reuse.
+                            images = Path(ep["images"])
+                            row["_images"] = str((images if images.is_absolute() else selection.parent / images).resolve())
                         if source.exists():
                             recorded = self.read(source, self.recording)
                             entry = next((item for item in recorded["episodes"] if item["group"].strip('/') == group), None)
@@ -253,7 +277,8 @@ class DemoCatalog:
                     if row.get(field) and not self.allowed(row[field]):
                         row[field] = None
                 row["video_status"] = ("ready" if row.get("_video") and Path(row["_video"]).is_file()
-                                       else "unavailable" if row["kind"] == "collected" else "pending")
+                                       else "unavailable" if row["kind"] == "collected" and not row.get("_render_videos")
+                                       else "pending")
                 row["duration_s"] = row.get("sample_count", 0) / 15
                 row["video_upgrade_pending"] = (row["kind"] == "generated" and row["video_status"] == "ready"
                                                 and not row["_render_current"])
@@ -268,11 +293,23 @@ class DemoCatalog:
         return [str(path), row["_group"], st.st_size, st.st_mtime_ns,
                 cfg.stat().st_mtime_ns if cfg.exists() else 0]
 
+    def labels(self, root, path):
+        """Nearest library_labels.json between the recording and its root: {"family", "session", "layout_regex"}."""
+        folder = path.parent
+        while folder.is_relative_to(root):
+            candidate = folder / "library_labels.json"
+            if candidate.is_file():
+                return self.read(candidate)
+            if folder == root:
+                break
+            folder = folder.parent
+        return None
+
     @staticmethod
-    def base(source, group, kind, family, task, session):
+    def base(source, group, kind, family, task, session, layout=None):
         match = re.search(r"(\d{2})Task$", task)
         return {"id": identity(source, group), "kind": kind, "family": family, "task": task,
-                "layout": match[1] if match else task, "session": session,
+                "layout": layout or (match[1] if match else task), "session": session,
                 "review": "unverified", "selected": False, "sample_count": 0,
                 "_source": str(Path(source).resolve()), "_group": group.strip('/'),
                 "_video": None, "_poster": None}

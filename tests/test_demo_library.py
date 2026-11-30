@@ -209,3 +209,50 @@ def test_api_media_ranges_live_refresh_and_root_restriction(library):
         new_root, _ = selection(library, "another_future_run")
         client.post('/api/demonstrations/refresh')
         assert client.get('/api/demonstrations?kind=generated').json()['total'] == 2
+
+
+def test_selection_images_and_labels_override(tmp_path):
+    collected, generated, cache = tmp_path / "collected", tmp_path / "generated", tmp_path / "export_cache"
+    images = cache / "rendered/abc/demo_0/images.hdf5"
+    images.parent.mkdir(parents=True); images.write_bytes(b"")
+    session = collected / "jugs_pnp_train_mug_301_human"
+    raw = session / "SimplePnp301Mug104Task/part_000/omy_demos.hdf5"
+    recording(raw)
+    with h5py.File(raw, "a") as f:
+        f["data"].attrs["robolab_omy_teleop"] = json.dumps({"task": "SimplePnp301Mug104Task"})
+    save_json(session / "library_labels.json", {"family": "mug_301", "session": session.name,
+                                                "layout_regex": r"(\d{3})Task$"})
+    lib = DemoCatalog([collected], [generated], tmp_path / "state", refresh_s=.01, image_roots=[cache])
+    root, ep = selection(lib)
+    ep.update(images=str(images), layout=104)
+    save_json(root / "selection.json", dict(selected_count=1, episodes=[ep]))
+    lib.refresh(force=True)
+    human, = [r for r in lib.rows.values() if r["kind"] == "collected"]
+    gen, = [r for r in lib.rows.values() if r["kind"] == "generated"]
+    assert (human["family"], human["layout"], human["session"]) == ("mug_301", "104", session.name)
+    assert gen["_images"] == str(images.resolve()) and gen["layout"] == "104"
+    # Without the image root the pre-rendered frames are outside the catalog and ignored.
+    other = DemoCatalog([collected], [generated], tmp_path / "state2", refresh_s=.01)
+    other.refresh(force=True)
+    gen, = [r for r in other.rows.values() if r["kind"] == "generated"]
+    assert gen["_images"] is None
+
+
+def test_collected_videos_are_opt_in(tmp_path):
+    collected, generated, cache = tmp_path / "collected", tmp_path / "generated", tmp_path / "cache"
+    generated.mkdir()
+    plain = collected / "20990101_120000_plain/Task/part_000/omy_demos.hdf5"
+    opted = collected / "opted_session/Task/part_000/omy_demos.hdf5"
+    recording(plain); recording(opted)
+    images = cache / "demo_0/images.hdf5"; images.parent.mkdir(parents=True); images.write_bytes(b"")
+    save_json(collected / "opted_session/library_labels.json",
+              {"videos": True, "images": {f"{opted.resolve()}::data/demo_0": str(images)}})
+    lib = DemoCatalog([collected], [generated], tmp_path / "state", refresh_s=.01, image_roots=[cache])
+    queue = VideoQueue(lib)
+    queue.reconcile()
+    rows = {Path(r["_source"]).parts[-4]: r for r in lib.rows.values()}
+    assert rows["opted_session"]["video_status"] == "pending"
+    assert rows["opted_session"]["_images"] == str(images.resolve())
+    assert rows["20990101_120000_plain"]["video_status"] == "unavailable"
+    claimed = queue.claim()
+    assert claimed["id"] == rows["opted_session"]["id"] and queue.claim() is None

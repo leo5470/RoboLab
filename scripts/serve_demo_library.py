@@ -15,6 +15,8 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--collected-root", action="append", type=Path)
     p.add_argument("--generated-root", action="append", type=Path)
+    p.add_argument("--image-root", action="append", type=Path, default=[],
+                   help="readable folder of pre-rendered frames named by selections (not scanned)")
     p.add_argument("--state-dir", type=Path, default=root / "output/demo_library")
     p.add_argument("--refresh-seconds", type=float, default=30)
     p.add_argument("--host", default="127.0.0.1")
@@ -26,7 +28,8 @@ def main():
     args = p.parse_args()
     from robolab.core.omy_postprocess.library import DemoCatalog
     catalog = DemoCatalog(args.collected_root or [root / "output/omy_teleop"],
-                          args.generated_root or [root / "output/omy_mimicgen"], args.state_dir, args.refresh_seconds)
+                          args.generated_root or [root / "output/omy_mimicgen"], args.state_dir, args.refresh_seconds,
+                          image_roots=args.image_root)
     if args.refresh_seconds <= 0 or len(set(args.gpus)) != len(args.gpus) or any(g < 0 for g in args.gpus):
         p.error("Refresh interval must be positive; GPU IDs must be distinct nonnegative integers")
     if args.run:
