@@ -158,8 +158,12 @@ def gather(run, session, thresholds, collected_root=None):
     return gather_candidates(candidates(run, session, collected_root), family, thresholds)
 
 
-def gather_candidates(recordings, family, thresholds):
-    """Assess a discovered recording index using the same mixed-data gates."""
+def gather_candidates(recordings, family, thresholds, *, allow_pool_sources=False):
+    """Assess a discovered recording index using the same mixed-data gates.
+
+    ``allow_pool_sources`` (opt-in) admits a generation that loaded a source pool when the episode
+    itself has exactly one recorded parent (the mixed-parent and lineage checks below still apply).
+    """
     rows, rejected, seen = [], [], set()
     for filename, origin in recordings.items():
         path = Path(filename)
@@ -186,7 +190,8 @@ def gather_candidates(recordings, family, thresholds):
                     # Only single-source generations are admitted. A pool loaded for a
                     # forced-source baseline still counts as multisource.
                     source_reason = ("missing_generation_sources" if not loaded else
-                                     "multi_source_generation" if len(loaded) != 1 else None)
+                                     "multi_source_generation" if len(loaded) != 1 and not allow_pool_sources
+                                     else None)
                 for ep in validation["episodes"]:
                     name = ep["name"]
                     if origin.get("accepted") is not None and name not in origin["accepted"]:
@@ -207,6 +212,8 @@ def gather_candidates(recordings, family, thresholds):
                             stream["data"][name].attrs.get("mimicgen_source", "{}")).get("parents") or [])
                         if len(set(parents)) > 1:
                             reasons.append("mixed_parent")
+                        elif allow_pool_sources and len(loaded) > 1 and len(set(parents)) != 1:
+                            reasons.append("pool_parent_unrecorded")
                     fingerprint = ep["fingerprint"]
                     if fingerprint in seen:
                         reasons.append("duplicate_trajectory")

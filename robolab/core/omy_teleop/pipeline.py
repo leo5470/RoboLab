@@ -321,14 +321,18 @@ def training_options(session, roots, count, collected_count):
             "camera_profile": "native_realtime_2"}
 
 
-def freeze_training_plan(pool, roots, count, collected_count):
-    """Write the builder's frozen selection from the published pool, or check an existing one."""
+def freeze_training_plan(pool, roots, count, collected_count, instruction=None):
+    """Write the builder's frozen selection from the published pool, or check an existing one.
+
+    ``instruction`` (optional) replaces the prompt each recording stored in its env_cfg.json, for task
+    files whose instruction was rewritten after recording (see task_source_history.json).
+    """
     options = training_options(pool["session"], roots, count, collected_count)
     rows = []
     for item in pool["episodes"]:
         row = {**item, "file": item["source_file"]}
         cfg = read_json(Path(row["file"]).parent / "env_cfg.json")
-        row["task_instruction"] = cfg.get("instruction") or row["task"]
+        row["task_instruction"] = instruction or cfg.get("instruction") or row["task"]
         rows.append(row)
     plan = {"options": options, "family": pool["family"], "episodes": rows,
             "quality_review": pool.get("quality_review", []), "rejected": pool.get("rejected", [])}
@@ -338,7 +342,8 @@ def freeze_training_plan(pool, roots, count, collected_count):
         if path.exists():
             previous = read_json(path)
             if (previous["options"] != options
-                    or {r["fingerprint"] for r in previous["episodes"]} != {r["fingerprint"] for r in rows}):
+                    or {r["fingerprint"] for r in previous["episodes"]} != {r["fingerprint"] for r in rows}
+                    or (instruction and {r["task_instruction"] for r in previous["episodes"]} != {instruction})):
                 raise ValueError(f"Training cache selection differs from the published pool: {path}")
         else:
             atomic_json(path, plan)

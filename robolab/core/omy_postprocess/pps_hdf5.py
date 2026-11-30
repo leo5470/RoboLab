@@ -148,8 +148,12 @@ def resize(frames):
     return image_tools.resize_with_pad(np.asarray(frames), *IMAGE_SIZE)
 
 
-def export_session(pool_dir, training_dir, output_root):
-    """Write OUTPUT_ROOT/SESSION/{pps.hdf5, manifest.json, validation.json}; return the directory."""
+def export_session(pool_dir, training_dir, output_root, *, task=None):
+    """Write OUTPUT_ROOT/SESSION/{pps.hdf5, manifest.json, validation.json}; return the directory.
+
+    ``task`` (optional) names the file-level task explicitly, for layout IDs that are not two digits
+    (e.g. ...A01103Task); every layout task must then be ``task`` + digits + ``Task``.
+    """
     pool_dir, training_dir, output_root = Path(pool_dir), Path(training_dir), Path(output_root)
     pool = json.loads((pool_dir / "dataset.json").read_text())
     training = json.loads((training_dir / "dataset.json").read_text())
@@ -167,7 +171,11 @@ def export_session(pool_dir, training_dir, output_root):
         if len(instructions) != 1:
             raise ValueError(f"One prompt per file is required; found {sorted(instructions)}")
         prompt = instructions.pop()
-        task = family_task({r["task"] for r in pool["episodes"]})
+        layout_tasks = {r["task"] for r in pool["episodes"]}
+        if task is None:
+            task = family_task(layout_tasks)
+        elif not all(re.fullmatch(re.escape(task) + r"\d{2,3}Task", t) for t in layout_tasks):
+            raise ValueError(f"Layout tasks are not {task}<NN|NNN>Task: {sorted(layout_tasks)}")
         out.attrs.update(fps=FPS, task=task, prompt=prompt, training_ready=False, format=FORMAT,
                          wire_convention=WIRE_CONVENTION, session=pool["session"])
         data = out.create_group("data")
