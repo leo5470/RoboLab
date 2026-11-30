@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Evaluate trained PPS proxy pairs on an object's Simple-PnP v2 layouts, paired with the base policy.
+"""Evaluate trained PPS proxy pairs on an object's layouts, paired with the base policy.
+
+The layouts are the object's tasks in one task folder: robolab/tasks/single_pnp_v2 by default, or
+another one with --task-dir (e.g. handles_pnp, see docs/handles_pnp_evaluation.md).
 
 One PPS server (default mode none, one --arm per pair) answers every run, so the base policy and
 every steered arm go through the same code path, client flags and noise keys, and layout i of one
@@ -35,7 +38,8 @@ from datetime import date
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-TASKS = REPO / "robolab/tasks/single_pnp_v2"
+TASK_ROOT = REPO / "robolab/tasks"
+DEFAULT_TASK_DIR = "single_pnp_v2"
 SERVER = REPO / "scripts/pps_single_stage/start_pps_server.sh"
 NO_RATE_LIMIT = "--/app/runLoops/main/rateLimitEnabled=false"  # Kit's wall-clock pacing of the render loop
 ANALYSE = REPO / "scripts/pps_single_stage/analyse_proxy_pairs.py"
@@ -49,20 +53,34 @@ def sha256(path):
     return digest.hexdigest()
 
 
-def object_tasks(name, folder=TASKS):
-    """(task number, [v2 task class per layout, in layout order]) of an object such as ``utilityjug_a01``."""
-    pattern = re.compile(rf"^pnp_(\d+)_{re.escape(name)}_(\d+)_task\.py$")
-    found = sorted((int(m.group(2)), m.group(1), path) for path in Path(folder).iterdir()
-                   if (m := pattern.match(path.name)))
+def object_tasks(name, folder=TASK_ROOT / DEFAULT_TASK_DIR):
+    """(object name, task number, [task class per layout, in layout order]) of an object.
+
+    ``name`` is the object name in the task file names, such as ``utilityjug_a01``. When two catalog
+    objects share a name (mug 073 and 301), add the catalog number: ``mug_301``.
+    """
+    def scan(object_name):
+        pattern = re.compile(rf"^pnp_(\d+)_{re.escape(object_name)}_(\d+)_task\.py$")
+        return sorted((int(m.group(2)), m.group(1), path) for path in Path(folder).iterdir()
+                      if (m := pattern.match(path.name)))
+
+    found, number = scan(name), None
+    if not found and (m := re.fullmatch(r"(.+)_(\d{3})", name)):
+        name, number = m.group(1), m.group(2)
+        found = [row for row in scan(name) if row[1] == number]
     if not found:
-        raise SystemExit(f"No v2 tasks for object {name!r} in {folder}")
+        raise SystemExit(f"No tasks for object {name!r}" + (f" number {number}" if number else "") + f" in {folder}")
+    numbers = sorted({row[1] for row in found})
+    if len(numbers) > 1:
+        raise SystemExit(f"{name!r} names several objects in {folder} ({', '.join(numbers)}); "
+                         f"pass one of {', '.join(f'{name}_{n}' for n in numbers)}")
     classes = []
     for _, _, path in found:
         match = re.search(r"^class (\w+)\(Task\)", path.read_text(), re.M)
         if not match:
             raise SystemExit(f"No task class in {path}")
         classes.append(match.group(1))
-    return found[0][1], classes
+    return name, found[0][1], classes
 
 
 def parse_layouts(text, count):
@@ -79,12 +97,19 @@ def parse_layouts(text, count):
 def pair_info(name, folder, verify=True):
     """Paths, hashes and training contract of one pair; checks each file against what training recorded."""
     folder, info = Path(folder).resolve(), {"name": name}
-    for part in ("v_ref", "v_task"):
-        checkpoint = folder / part / "final.pt"
+    # Training writes v_ref/ and v_task/; pairs trained on relative joint positions use v_ref_rel/ and v_task_rel/.
+    layouts = [parts for parts in (("v_ref", "v_task"), ("v_ref_rel", "v_task_rel"))
+               if all((folder / part).is_dir() for part in parts)]
+    if len(layouts) != 1:
+        raise SystemExit(f"{name}: {folder} must hold exactly one of v_ref/ + v_task/ or v_ref_rel/ + v_task_rel/")
+    ref_dir, task_dir = layouts[0]
+    info["folders"] = [ref_dir, task_dir]
+    for part, sub in (("v_ref", ref_dir), ("v_task", task_dir)):
+        checkpoint = folder / sub / "final.pt"
         if not checkpoint.is_file():
             raise SystemExit(f"{name}: missing {checkpoint}")
         info[part] = str(checkpoint)
-        tracking = folder / part / "tracking.json"
+        tracking = folder / sub / "tracking.json"
         recorded = json.loads(tracking.read_text()).get("final_sha256") if tracking.is_file() else None
         if verify:
             info[f"{part}_sha256"] = actual = sha256(checkpoint)
@@ -92,7 +117,7 @@ def pair_info(name, folder, verify=True):
                 raise SystemExit(f"{name}: {checkpoint} does not match the hash recorded at training time")
             if not recorded:
                 print(f"{name}: no recorded hash for {part} (no tracking.json); not verified", flush=True)
-    manifest = folder / "v_task" / "manifest.json"
+    manifest = folder / task_dir / "manifest.json"
     if manifest.is_file():
         meta = json.loads(manifest.read_text()).get("meta", {})
         contract = meta.get("contract", {})
@@ -140,7 +165,7 @@ def client_command(args, tasks, label, folder, arm=None, gamma=0.0, gpu=None, mo
     steer = ["--mode", mode or args.mode, "--gamma", f"{gamma:g}", "--arm", arm] if arm else ["--mode", "none", "--gamma", "0.0"]
     return [str(REPO / ".venv/bin/python"), "policies/pps/run.py", "--remote-host", "localhost",
             "--remote-port", str(args.port), *steer, "--headless", "--device", "cuda:0",
-            "--num-envs", "1", "--num-runs", "1", "--video-mode", "none", "--task-dirs", "single_pnp_v2",
+            "--num-envs", "1", "--num-runs", "1", "--video-mode", "none", "--task-dirs", args.task_dir,
             "--pps-task", label, "--output-folder-name", folder,
             *(["--open-loop-horizon", str(args.open_loop_horizon)] if args.open_loop_horizon else []),
             f"--kit_args={pin_kit_args(args.slots[0] if gpu is None else gpu, args.no_rate_limit)}", "--task", *tasks]
@@ -186,9 +211,14 @@ def port_open(port):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--object", required=True, help="Object name as in the v2 task files, e.g. utilityjug_a01")
+    parser.add_argument("--object", required=True,
+                        help="Object name as in the task files, e.g. utilityjug_a01; add the catalog number when "
+                             "two objects share the name, e.g. mug_301")
+    parser.add_argument("--task-dir", default=DEFAULT_TASK_DIR,
+                        help=f"Task folder under robolab/tasks holding the layouts (default {DEFAULT_TASK_DIR}), "
+                             "e.g. handles_pnp")
     parser.add_argument("--pair", action="append", default=[], metavar="NAME=DIR", required=True,
-                        help="A trained pair: a short arm name and its folder (v_ref/, v_task/); repeat")
+                        help="A trained pair: a short arm name and its folder (v_ref/ + v_task/, or v_ref_rel/ + v_task_rel/); repeat")
     parser.add_argument("--gammas", type=float, nargs="*", default=[0.4],
                         help="Steering strengths of --mode (default 0.4; may be empty when --naive-gammas is given)")
     parser.add_argument("--naive-gammas", type=float, nargs="*", default=[],
@@ -197,9 +227,12 @@ def main(argv=None):
     parser.add_argument("--mode", choices=["pps", "naive"], default="pps",
                         help="Steering of the pair arms: pps adds gamma*(v_task - v_ref); naive adds gamma*(v_task - v_base), "
                              "so naive at gamma 1 is the task proxy alone. Naive runs are named <pair>_naive_g<gamma>")
-    parser.add_argument("--layouts", default=None, help="Layout indices, e.g. 0-49 (default: all) or 0,3,7")
+    parser.add_argument("--layouts", default=None,
+                        help="Positions in the object's layout order, e.g. 0-49 (default: all) or 0,3,7; position 0 is "
+                             "the first layout, e.g. layout 50 in handles_pnp")
     parser.add_argument("--tag", default=date.today().strftime("%Y%m%d"), help="Suffix of the output folders")
-    parser.add_argument("--prefix", default=None, help="Output folder prefix (default pps_v2_<object>)")
+    parser.add_argument("--prefix", default=None,
+                        help="Output folder prefix (default pps_v2_<object>, or pps_<task-dir>_<object> with --task-dir)")
     parser.add_argument("--base-run", type=Path, default=None,
                         help="Finished base-policy run of the same layouts to pair with, made with the same "
                              "--pps-task label and flags under the current success rule; skips the base run")
@@ -227,7 +260,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
     args.slots = args.client_gpu * args.parallel if len(args.client_gpu) == 1 else list(args.client_gpu)
 
-    number, classes = object_tasks(args.object)
+    if not re.fullmatch(r"[A-Za-z0-9_]+", args.task_dir) or not (TASK_ROOT / args.task_dir).is_dir():
+        parser.error(f"--task-dir {args.task_dir!r} is not a folder under {TASK_ROOT}")
+    object_name, number, classes = object_tasks(args.object, TASK_ROOT / args.task_dir)
     picked = parse_layouts(args.layouts, len(classes)) if args.layouts else list(range(len(classes)))
     tasks = [classes[i] for i in picked]
     pairs = []
@@ -236,7 +271,7 @@ def main(argv=None):
         if not re.fullmatch(r"[A-Za-z0-9_.-]+", name) or not folder or name in {p["name"] for p in pairs} | {"base"}:
             parser.error(f"--pair needs a unique NAME=DIR with a plain name (got {item})")
         pairs.append(pair_info(name, folder, verify=not (args.no_verify or args.dry_run)))
-    expected = "SimplePnp" + number + "".join(part.capitalize() for part in args.object.split("_"))
+    expected = "SimplePnp" + number + "".join(part.capitalize() for part in object_name.split("_"))
     trained = {p.get("task") for p in pairs} - {None}
     if len(trained) > 1:
         parser.error(f"The pairs were trained for different tasks: {sorted(trained)}")
@@ -247,7 +282,8 @@ def main(argv=None):
         print(f"pair {pair['name']}: task {pair.get('task')}, {pair.get('steps')} steps on {pair.get('dataset_rows')} "
               f"rows, data {str(pair.get('dataset_digest'))[:12]}, prompt {pair.get('prompt')!r}", flush=True)
 
-    prefix = args.prefix or (f"pps_v2_{args.object}" + ("_fast" if args.no_rate_limit else "")
+    scope = "v2" if args.task_dir == DEFAULT_TASK_DIR else args.task_dir
+    prefix = args.prefix or (f"pps_{scope}_{args.object}" + ("_fast" if args.no_rate_limit else "")
                              + (f"_h{args.open_loop_horizon}" if args.open_loop_horizon else ""))
     report_dir = REPO / "output" / f"{prefix}_eval_{args.tag}"
     base_dir = args.base_run.resolve() if args.base_run else REPO / "output" / f"{prefix}_base_{args.tag}"
@@ -268,7 +304,8 @@ def main(argv=None):
     server_env = {"PORT": str(args.port), "SERVER_GPU": str(args.server_gpu), "MODE": "none", "GAMMA": "0.0"}
     server_command = [str(SERVER), *(x for p in pairs for x in ("--arm", f"{p['name']}={p['v_ref']},{p['v_task']}"))]
     todo = [run for run in runs if not finished(REPO / "output" / run["folder"], tasks)]
-    print(f"{len(tasks)} layouts of {args.object}; label {label}; {len(runs)} runs, {len(todo)} to do", flush=True)
+    print(f"{len(tasks)} layouts of {args.object} in {args.task_dir}; label {label}; {len(runs)} runs, {len(todo)} to do",
+          flush=True)
     if args.dry_run:
         print(" ".join(f"{k}={v}" for k, v in server_env.items()), " ".join(server_command))
         for run in todo:
@@ -279,7 +316,7 @@ def main(argv=None):
     report_dir.mkdir(parents=True, exist_ok=True)
     revision = subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO, capture_output=True, text=True).stdout.strip()
     (report_dir / "evaluation.json").write_text(json.dumps({
-        "object": args.object, "layouts": picked, "tasks": tasks, "pps_task": label, "mode": args.mode, "gammas": args.gammas, "naive_gammas": args.naive_gammas,
+        "object": args.object, "task_dir": args.task_dir, "layouts": picked, "tasks": tasks, "pps_task": label, "mode": args.mode, "gammas": args.gammas, "naive_gammas": args.naive_gammas,
         "pairs": pairs, "base_run": str(base_dir), "rate_limiter": not args.no_rate_limit, "open_loop_horizon": args.open_loop_horizon, "server": {"env": server_env, "command": server_command},
         "runs": runs, "robolab_revision": revision, "started_unix_s": time.time()}, indent=1) + "\n")
     failed = []

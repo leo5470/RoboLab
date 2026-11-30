@@ -17,7 +17,8 @@ the earlier campaigns and their results, see
 - **The PPS repo** at `/tmp2/leocheng/pps` (override with `PPS_DIR`) with the converted base
   checkpoint `runs/ckpt/pi05_droid_jointpos_pt`.
 - **The trained pairs**, unzipped. Each pair is a folder with `v_ref/` and `v_task/`, each holding
-  `final.pt`, `manifest.json` and `tracking.json`, as the training job writes them.
+  `final.pt`, `manifest.json` and `tracking.json`, as the training job writes them. Pairs trained on
+  relative joint positions use `v_ref_rel/` and `v_task_rel/` instead; either layout is accepted.
 - **Free GPU memory.** The server needs about 9.5 GB; it goes on GPU 1 (the 10 GB card) and fills
   it. Each simulation needs about 6.5 GB on GPU 0; three at once use about 20 of its 24 GB. The
   machine is shared: the script waits until the memory it needs is free and never stops other jobs.
@@ -34,7 +35,10 @@ scripts/pps_single_stage/eval_proxy_pairs.py --object utilityjug_a01 \
 ```
 
 `--object` is the object's name in the v2 task files (`pnp_283_utilityjug_a01_00_task.py` gives
-`utilityjug_a01`). The name before `=` in `--pair` is the arm name used in folder names and in the
+`utilityjug_a01`). When two catalog objects share a name (mug 073 and 301, pitcher 074 and 303), add
+the catalog number, as in `mug_301`; the bare name is refused. `--task-dir` takes the layouts from
+another folder under `robolab/tasks` (default `single_pnp_v2`); for the handles_pnp suite see
+[handles_pnp_evaluation.md](handles_pnp_evaluation.md). The name before `=` in `--pair` is the arm name used in folder names and in the
 report. Add `--dry-run` to print the server and client commands without starting anything.
 
 What it does, in order:
