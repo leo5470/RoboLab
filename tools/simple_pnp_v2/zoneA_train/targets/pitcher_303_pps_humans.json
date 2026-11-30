@@ -1,0 +1,31 @@
+{
+ "humans": [
+  104,
+  119,
+  123,
+  126,
+  132,
+  133,
+  134,
+  189,
+  191,
+  212
+ ],
+ "recorded": [
+  104,
+  119,
+  120,
+  123,
+  125,
+  126,
+  130,
+  132,
+  133,
+  134,
+  136,
+  189,
+  191,
+  212
+ ],
+ "why": "T50 pool allows <=10 collected (pipeline.verify_pool); 4 opposite-side extras + 6 originals by maximin over position+handle offset (user 2026-11-28)"
+}

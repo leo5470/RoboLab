@@ -1,0 +1,6 @@
+{
+ "over_bin": false,
+ "why": "user 2026-11-27: A/B test output/omy_mimicgen/test_overbin_pitcher_303 (no over-bin 7/7 quality-pass vs 5/7; pool 14 vs 6 incl. the positive-side extras)",
+ "interpolation_s": 0.4,
+ "why_interpolation": "user 2026-11-29: the 1.0 s floor slowed the short no-over-bin lift->carry bridge to ~0.1 m/s (36/40 demos, e.g. episode efb03d0fea11edc9388936ec); 0.4 s lets the 0.25 m/s limit set the length"
+}

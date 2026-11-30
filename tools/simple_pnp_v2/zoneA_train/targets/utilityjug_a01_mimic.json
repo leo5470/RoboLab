@@ -1,0 +1,4 @@
+{
+ "interpolation_s": 0.4,
+ "why_interpolation": "user 2026-11-29: same as pitcher_303 (1.0 s floor slowed short bridges); 0.4 s lets the 0.25 m/s limit set the length"
+}
